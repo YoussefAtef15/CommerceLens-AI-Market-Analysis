@@ -1,0 +1,684 @@
+/* =====================================================
+   DiaMeal AI — Premium Futuristic Dark UI
+   Global stylesheet loaded via st.markdown
+   ===================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Orbitron:wght@400;700;900&display=swap');
+
+/* ---------- CSS Variables ---------- */
+:root {
+  --bg-deep:      #020711;
+  --bg-card:      rgba(5, 15, 35, 0.85);
+  --bg-glass:     rgba(0, 200, 255, 0.04);
+  --cyan:         #00d4ff;
+  --cyan-dim:     rgba(0, 212, 255, 0.18);
+  --cyan-glow:    0 0 24px rgba(0,212,255,0.55), 0 0 60px rgba(0,212,255,0.2);
+  --blue:         #1a6dff;
+  --safe:         #00ff9d;
+  --risky:        #ff9a00;
+  --dangerous:    #ff3a5c;
+  --text-primary: #e8f4ff;
+  --text-muted:   #6a8aaa;
+  --border:       rgba(0, 212, 255, 0.18);
+  --border-glow:  rgba(0, 212, 255, 0.45);
+  --radius:       16px;
+  --radius-lg:    24px;
+  --transition:   all 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* ---------- Base Reset ---------- */
+*, *::before, *::after { box-sizing: border-box; }
+
+/* ---------- Streamlit Root Overrides ---------- */
+.stApp {
+  background: var(--bg-deep) !important;
+  font-family: 'Inter', sans-serif !important;
+  color: var(--text-primary) !important;
+}
+
+/* Animated background grid */
+.stApp::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  background:
+    radial-gradient(ellipse 80% 50% at 20% 10%, rgba(0,212,255,0.07) 0%, transparent 60%),
+    radial-gradient(ellipse 60% 40% at 80% 80%, rgba(26,109,255,0.06) 0%, transparent 60%),
+    linear-gradient(180deg, #020711 0%, #030d1a 100%);
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* ---------- Scrollbar ---------- */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: #050e20; }
+::-webkit-scrollbar-thumb { background: rgba(0,212,255,0.3); border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: rgba(0,212,255,0.6); }
+
+/* ---------- Typography ---------- */
+h1, h2, h3 { font-family: 'Orbitron', 'Inter', sans-serif !important; }
+h1 { font-size: clamp(2rem, 5vw, 3.5rem) !important; font-weight: 900 !important; color: var(--text-primary) !important; }
+h2 { font-size: clamp(1.4rem, 3vw, 2rem) !important; font-weight: 700 !important; color: var(--cyan) !important; }
+h3 { font-size: 1.15rem !important; font-weight: 600 !important; }
+
+/* ---------- Sidebar ---------- */
+section[data-testid="stSidebar"] {
+  background: rgba(2, 10, 25, 0.97) !important;
+  border-right: 1px solid var(--border) !important;
+  backdrop-filter: blur(12px);
+}
+section[data-testid="stSidebar"] .stSelectbox label,
+section[data-testid="stSidebar"] p,
+section[data-testid="stSidebar"] span { color: var(--text-primary) !important; }
+
+/* Sidebar navigation links */
+section[data-testid="stSidebar"] a[data-testid="stSidebarNavLink"] {
+  border-radius: 10px !important;
+  padding: 0.55rem 1rem !important;
+  margin: 0.12rem 0 !important;
+  color: var(--text-muted) !important;
+  font-size: 0.875rem !important;
+  font-weight: 500 !important;
+  letter-spacing: 0.02em !important;
+  transition: var(--transition) !important;
+  border: 1px solid transparent !important;
+  text-decoration: none !important;
+}
+section[data-testid="stSidebar"] a[data-testid="stSidebarNavLink"]:hover {
+  background: rgba(0, 212, 255, 0.08) !important;
+  color: var(--cyan) !important;
+  border-color: rgba(0, 212, 255, 0.2) !important;
+  padding-left: 1.3rem !important;
+}
+section[data-testid="stSidebar"] a[data-testid="stSidebarNavLink"][aria-current="page"] {
+  background: rgba(0, 212, 255, 0.12) !important;
+  color: var(--cyan) !important;
+  border-color: rgba(0, 212, 255, 0.35) !important;
+  box-shadow: 0 0 14px rgba(0, 212, 255, 0.1) !important;
+  font-weight: 600 !important;
+}
+
+/* Nav items container */
+section[data-testid="stSidebarNavItems"] {
+  padding: 0.4rem 0.5rem 0 !important;
+}
+
+/* Hide the raw "app" navigation header shown above the page list */
+section[data-testid="stSidebarNavItems"] > div:first-child { display: none !important; }
+
+
+/* ---------- Glassmorphism Cards ---------- */
+.glass-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  backdrop-filter: blur(20px) saturate(180%);
+  -webkit-backdrop-filter: blur(20px) saturate(180%);
+  padding: 2rem;
+  box-shadow: 0 8px 40px rgba(0,0,0,0.5), inset 0 1px 0 rgba(255,255,255,0.05);
+  transition: var(--transition);
+  position: relative;
+  overflow: hidden;
+}
+.glass-card::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, var(--cyan), transparent);
+  opacity: 0.6;
+}
+.glass-card:hover {
+  border-color: var(--border-glow);
+  box-shadow: var(--cyan-glow), 0 8px 40px rgba(0,0,0,0.5);
+  transform: translateY(-2px);
+}
+
+/* ---------- Neon Title ---------- */
+.neon-title {
+  font-family: 'Orbitron', sans-serif;
+  font-weight: 900;
+  letter-spacing: 0.04em;
+  background: linear-gradient(135deg, #00d4ff 0%, #ffffff 50%, #1a6dff 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  text-shadow: none;
+  filter: drop-shadow(0 0 20px rgba(0,212,255,0.5));
+}
+
+/* ---------- Risk Badges ---------- */
+.badge-safe {
+  background: rgba(0,255,157,0.12);
+  color: var(--safe);
+  border: 1px solid rgba(0,255,157,0.4);
+  padding: 0.3rem 1rem;
+  border-radius: 50px;
+  font-weight: 700;
+  font-size: 0.85rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  display: inline-block;
+  animation: pulse-safe 2.5s ease-in-out infinite;
+}
+.badge-risky {
+  background: rgba(255,154,0,0.12);
+  color: var(--risky);
+  border: 1px solid rgba(255,154,0,0.4);
+  padding: 0.3rem 1rem;
+  border-radius: 50px;
+  font-weight: 700;
+  font-size: 0.85rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  display: inline-block;
+  animation: pulse-risky 2.5s ease-in-out infinite;
+}
+.badge-dangerous {
+  background: rgba(255,58,92,0.12);
+  color: var(--dangerous);
+  border: 1px solid rgba(255,58,92,0.4);
+  padding: 0.3rem 1rem;
+  border-radius: 50px;
+  font-weight: 700;
+  font-size: 0.85rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  display: inline-block;
+  animation: pulse-danger 2.5s ease-in-out infinite;
+}
+
+@keyframes pulse-safe {
+  0%,100% { box-shadow: 0 0 8px rgba(0,255,157,0.2); }
+  50%      { box-shadow: 0 0 20px rgba(0,255,157,0.5), 0 0 40px rgba(0,255,157,0.15); }
+}
+@keyframes pulse-risky {
+  0%,100% { box-shadow: 0 0 8px rgba(255,154,0,0.2); }
+  50%      { box-shadow: 0 0 20px rgba(255,154,0,0.5), 0 0 40px rgba(255,154,0,0.15); }
+}
+@keyframes pulse-danger {
+  0%,100% { box-shadow: 0 0 8px rgba(255,58,92,0.2); }
+  50%      { box-shadow: 0 0 20px rgba(255,58,92,0.5), 0 0 40px rgba(255,58,92,0.15); }
+}
+
+/* ---------- Confidence Meter ---------- */
+.conf-bar-wrap { margin: 0.5rem 0; }
+.conf-label { display: flex; justify-content: space-between; margin-bottom: 0.25rem; font-size: 0.85rem; }
+.conf-bar-bg { background: rgba(255,255,255,0.06); border-radius: 50px; height: 10px; overflow: hidden; }
+.conf-bar-fill {
+  height: 100%;
+  border-radius: 50px;
+  position: relative;
+  transition: width 1s cubic-bezier(0.4, 0, 0.2, 1);
+}
+.conf-bar-fill::after {
+  content: '';
+  position: absolute;
+  right: 0; top: 0; bottom: 0;
+  width: 24px;
+  background: rgba(255,255,255,0.35);
+  border-radius: 50%;
+  filter: blur(6px);
+}
+.fill-safe      { background: linear-gradient(90deg, #00c47a, #00ff9d); }
+.fill-risky     { background: linear-gradient(90deg, #cc6600, #ff9a00); }
+.fill-dangerous { background: linear-gradient(90deg, #cc1130, #ff3a5c); }
+.fill-primary   { background: linear-gradient(90deg, #0055dd, #00d4ff); }
+
+/* ---------- Metric Cards ---------- */
+.metric-card {
+  background: rgba(0,212,255,0.03);
+  border: 1px solid rgba(0,212,255,0.12);
+  border-radius: var(--radius);
+  padding: 1.25rem 1.5rem;
+  text-align: center;
+  transition: var(--transition);
+}
+.metric-card:hover {
+  border-color: rgba(0,212,255,0.35);
+  background: rgba(0,212,255,0.07);
+  transform: translateY(-3px);
+  box-shadow: 0 0 30px rgba(0,212,255,0.15);
+}
+.metric-value {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 2rem;
+  font-weight: 900;
+  color: var(--cyan);
+  line-height: 1;
+}
+.metric-label {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  margin-top: 0.5rem;
+}
+
+/* ---------- Buttons ---------- */
+.stButton > button {
+  background: linear-gradient(135deg, rgba(0,212,255,0.15), rgba(26,109,255,0.15)) !important;
+  border: 1px solid var(--border-glow) !important;
+  color: var(--cyan) !important;
+  border-radius: 12px !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.04em !important;
+  padding: 0.6rem 1.5rem !important;
+  transition: var(--transition) !important;
+  font-family: 'Inter', sans-serif !important;
+}
+.stButton > button:hover {
+  background: linear-gradient(135deg, rgba(0,212,255,0.3), rgba(26,109,255,0.3)) !important;
+  box-shadow: var(--cyan-glow) !important;
+  transform: translateY(-2px) !important;
+}
+.stButton > button:active { transform: translateY(0) !important; }
+
+/* Primary action button */
+.stButton > button[kind="primary"] {
+  background: linear-gradient(135deg, #00a8cc, #1a6dff) !important;
+  color: #fff !important;
+  border: none !important;
+}
+.stButton > button[kind="primary"]:hover {
+  background: linear-gradient(135deg, #00d4ff, #2277ff) !important;
+}
+
+/* ---------- Inputs ---------- */
+.stTextInput > div > div > input,
+.stNumberInput > div > div > input,
+.stSelectbox > div > div > div,
+.stMultiSelect > div > div > div {
+  background: rgba(0,20,50,0.6) !important;
+  border: 1px solid var(--border) !important;
+  border-radius: 10px !important;
+  color: var(--text-primary) !important;
+}
+.stTextInput > div > div > input:focus,
+.stNumberInput > div > div > input:focus {
+  border-color: var(--cyan) !important;
+  box-shadow: 0 0 12px rgba(0,212,255,0.25) !important;
+}
+label, .stSelectbox label, .stNumberInput label, .stSlider label {
+  color: var(--text-muted) !important;
+  font-size: 0.85rem !important;
+  font-weight: 500 !important;
+  letter-spacing: 0.04em !important;
+}
+
+/* ---------- Sliders ---------- */
+.stSlider > div > div > div > div {
+  background: linear-gradient(90deg, var(--cyan), var(--blue)) !important;
+}
+
+/* ---------- Dividers ---------- */
+hr, .stDivider { border-color: var(--border) !important; }
+
+/* ---------- File Uploader ---------- */
+.stFileUploader > div {
+  background: rgba(0,212,255,0.03) !important;
+  border: 2px dashed var(--border) !important;
+  border-radius: var(--radius) !important;
+  transition: var(--transition) !important;
+}
+.stFileUploader > div:hover {
+  border-color: var(--cyan) !important;
+  background: rgba(0,212,255,0.07) !important;
+}
+
+/* ---------- Info / Warning / Error boxes ---------- */
+.stAlert {
+  border-radius: var(--radius) !important;
+  border-left-width: 4px !important;
+  background: rgba(0,10,30,0.8) !important;
+}
+
+/* ---------- Tabs ---------- */
+.stTabs [data-baseweb="tab-list"] {
+  background: rgba(0,10,30,0.6) !important;
+  border-radius: 12px !important;
+  padding: 0.25rem !important;
+  gap: 0.25rem !important;
+}
+.stTabs [data-baseweb="tab"] {
+  background: transparent !important;
+  color: var(--text-muted) !important;
+  border-radius: 10px !important;
+  padding: 0.5rem 1.25rem !important;
+  font-weight: 500 !important;
+  transition: var(--transition) !important;
+}
+.stTabs [aria-selected="true"] {
+  background: rgba(0,212,255,0.15) !important;
+  color: var(--cyan) !important;
+  box-shadow: 0 0 20px rgba(0,212,255,0.2) !important;
+}
+
+/* ---------- Plotly Charts ---------- */
+.js-plotly-plot .plotly .bg { fill: transparent !important; }
+.js-plotly-plot .plotly .paper-bgcolor { fill: transparent !important; }
+
+/* ---------- Animations ---------- */
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(30px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+@keyframes glowPulse {
+  0%,100% { filter: drop-shadow(0 0 8px rgba(0,212,255,0.4)); }
+  50%      { filter: drop-shadow(0 0 24px rgba(0,212,255,0.9)); }
+}
+@keyframes scanline {
+  0%   { transform: translateY(-100%); }
+  100% { transform: translateY(100vh); }
+}
+@keyframes floatParticle {
+  0%,100% { transform: translateY(0) rotate(0deg); opacity: 0.6; }
+  50%      { transform: translateY(-20px) rotate(180deg); opacity: 1; }
+}
+@keyframes borderPulse {
+  0%,100% { border-color: rgba(0,212,255,0.18); }
+  50%      { border-color: rgba(0,212,255,0.55); }
+}
+@keyframes shimmer {
+  0%   { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+.animate-fadeup    { animation: fadeInUp 0.6s ease both; }
+.animate-fadein    { animation: fadeIn 0.5s ease both; }
+.animate-glow      { animation: glowPulse 2s ease-in-out infinite; }
+.animate-float     { animation: floatParticle 4s ease-in-out infinite; }
+.animate-border    { animation: borderPulse 3s ease-in-out infinite; }
+
+/* Staggered animation delays */
+.delay-1 { animation-delay: 0.1s; }
+.delay-2 { animation-delay: 0.2s; }
+.delay-3 { animation-delay: 0.3s; }
+.delay-4 { animation-delay: 0.4s; }
+.delay-5 { animation-delay: 0.5s; }
+
+/* ---------- Hero Section ---------- */
+.hero-section {
+  text-align: center;
+  padding: 3rem 2rem;
+  position: relative;
+}
+.hero-subtitle {
+  font-size: 1.15rem;
+  color: var(--text-muted);
+  max-width: 640px;
+  margin: 1rem auto 0;
+  line-height: 1.7;
+}
+.hero-badge {
+  display: inline-block;
+  background: rgba(0,212,255,0.1);
+  border: 1px solid rgba(0,212,255,0.3);
+  color: var(--cyan);
+  padding: 0.35rem 1rem;
+  border-radius: 50px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  margin-bottom: 1rem;
+}
+
+/* ---------- Feature Grid ---------- */
+.feature-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1rem;
+  margin: 1.5rem 0;
+}
+.feature-item {
+  background: rgba(0,212,255,0.03);
+  border: 1px solid rgba(0,212,255,0.1);
+  border-radius: var(--radius);
+  padding: 1.25rem;
+  text-align: center;
+  transition: var(--transition);
+}
+.feature-item:hover {
+  border-color: rgba(0,212,255,0.35);
+  background: rgba(0,212,255,0.07);
+  transform: translateY(-4px);
+  box-shadow: 0 0 30px rgba(0,212,255,0.12);
+}
+.feature-icon { font-size: 2rem; margin-bottom: 0.75rem; }
+.feature-name { font-weight: 600; font-size: 0.95rem; color: var(--text-primary); }
+.feature-desc { font-size: 0.78rem; color: var(--text-muted); margin-top: 0.35rem; }
+
+/* ---------- Prediction Result Card ---------- */
+.pred-card {
+  border-radius: var(--radius-lg);
+  padding: 2rem;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+  animation: fadeInUp 0.5s ease;
+}
+.pred-card.safe {
+  background: rgba(0,255,157,0.05);
+  border: 2px solid rgba(0,255,157,0.35);
+  box-shadow: 0 0 40px rgba(0,255,157,0.12), inset 0 0 60px rgba(0,255,157,0.03);
+}
+.pred-card.risky {
+  background: rgba(255,154,0,0.05);
+  border: 2px solid rgba(255,154,0,0.35);
+  box-shadow: 0 0 40px rgba(255,154,0,0.12), inset 0 0 60px rgba(255,154,0,0.03);
+}
+.pred-card.dangerous {
+  background: rgba(255,58,92,0.05);
+  border: 2px solid rgba(255,58,92,0.35);
+  box-shadow: 0 0 40px rgba(255,58,92,0.12), inset 0 0 60px rgba(255,58,92,0.03);
+}
+.pred-label {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 2.5rem;
+  font-weight: 900;
+  letter-spacing: 0.05em;
+  line-height: 1;
+  margin: 0.5rem 0;
+}
+.pred-label.safe      { color: var(--safe); text-shadow: 0 0 20px rgba(0,255,157,0.5); }
+.pred-label.risky     { color: var(--risky); text-shadow: 0 0 20px rgba(255,154,0,0.5); }
+.pred-label.dangerous { color: var(--dangerous); text-shadow: 0 0 20px rgba(255,58,92,0.5); }
+.pred-confidence { font-size: 1rem; color: var(--text-muted); margin-top: 0.5rem; }
+
+/* ---------- Spinner / Loading ---------- */
+.loading-spinner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  padding: 2rem;
+}
+.spinner-ring {
+  width: 56px; height: 56px;
+  border: 3px solid rgba(0,212,255,0.15);
+  border-top-color: var(--cyan);
+  border-radius: 50%;
+  animation: spin 0.9s linear infinite;
+}
+@keyframes spin { to { transform: rotate(360deg); } }
+
+/* ---------- Table ---------- */
+.stDataFrame { background: rgba(0,10,30,0.6) !important; border-radius: var(--radius) !important; }
+.stDataFrame thead th {
+  background: rgba(0,212,255,0.08) !important;
+  color: var(--cyan) !important;
+  font-weight: 600 !important;
+}
+
+/* ---------- Expander ---------- */
+.streamlit-expanderHeader {
+  background: rgba(0,212,255,0.04) !important;
+  border-radius: var(--radius) !important;
+  color: var(--cyan) !important;
+  border: 1px solid var(--border) !important;
+}
+
+/* ---------- Progress Bar ---------- */
+.stProgress > div > div > div { background: linear-gradient(90deg, var(--cyan), var(--blue)) !important; }
+
+/* ---------- Tooltip ---------- */
+.tooltip-wrap { position: relative; display: inline-block; cursor: help; }
+.tooltip-wrap .tooltip-text {
+  visibility: hidden;
+  background: rgba(0,10,30,0.95);
+  border: 1px solid var(--border);
+  color: var(--text-primary);
+  padding: 0.5rem 0.85rem;
+  border-radius: 8px;
+  position: absolute;
+  z-index: 100;
+  bottom: 125%;
+  left: 50%;
+  transform: translateX(-50%);
+  white-space: nowrap;
+  font-size: 0.8rem;
+  opacity: 0;
+  transition: opacity 0.25s;
+}
+.tooltip-wrap:hover .tooltip-text { visibility: visible; opacity: 1; }
+
+/* ═══════════════════════════════════════════════════════════
+   RESPONSIVE DESIGN — All screen sizes
+   ═══════════════════════════════════════════════════════════ */
+
+/* ── Large screens (1200px+) — default, already handled above ── */
+
+/* ── Medium screens (768–1200px) ── */
+@media (max-width: 1200px) {
+  .feature-grid { grid-template-columns: repeat(3, 1fr); }
+  .hero-subtitle { font-size: 1rem; max-width: 90%; }
+  h1 { font-size: clamp(1.8rem, 4vw, 3rem) !important; }
+}
+
+/* ── Tablet (768px) ── */
+@media (max-width: 768px) {
+  /* Layout */
+  .feature-grid { grid-template-columns: repeat(2, 1fr); }
+  .glass-card   { padding: 1.5rem; }
+  .pred-label   { font-size: 2rem; }
+
+  /* Hero */
+  .hero-section { padding: 2rem 1rem; }
+  .hero-subtitle {
+    font-size: 0.92rem;
+    max-width: 100%;
+    padding: 0 0.5rem;
+  }
+  h1 { font-size: clamp(1.6rem, 5vw, 2.5rem) !important; }
+
+  /* Metric cards — stack to 2 columns */
+  [data-testid="stHorizontalBlock"] > div {
+    min-width: 45% !important;
+  }
+
+  /* Stats row  */
+  .metric-card { padding: 0.9rem 0.75rem; }
+  .metric-value { font-size: 1.5rem; }
+  .metric-label { font-size: 0.65rem; }
+}
+
+/* ── Mobile (480px) ── */
+@media (max-width: 480px) {
+  /* Layout */
+  .feature-grid { grid-template-columns: 1fr; }
+  .glass-card   { padding: 1rem 0.85rem; border-radius: 14px; }
+
+  /* Hero */
+  .hero-badge   { font-size: 0.7rem; padding: 0.28rem 0.75rem; }
+  .hero-subtitle { font-size: 0.85rem; }
+  h1 { font-size: clamp(1.4rem, 7vw, 2rem) !important; letter-spacing: 0.02em !important; }
+  h2 { font-size: 1.2rem !important; }
+  h3 { font-size: 1rem !important; }
+
+  /* Prediction card */
+  .pred-label { font-size: 1.6rem; }
+  .pred-card  { padding: 1.25rem; }
+
+  /* Metric */
+  .metric-card  { padding: 0.75rem 0.5rem; }
+  .metric-value { font-size: 1.3rem; }
+  .metric-label { font-size: 0.6rem; letter-spacing: 0.05em; }
+
+  /* Tabs */
+  .stTabs [data-baseweb="tab"] { padding: 0.4rem 0.75rem !important; font-size: 0.8rem !important; }
+
+  /* Sidebar */
+  section[data-testid="stSidebar"] { min-width: 200px !important; }
+}
+
+/* ── Very small mobile (360px) ── */
+@media (max-width: 360px) {
+  .glass-card { padding: 0.85rem 0.7rem; border-radius: 12px; }
+  h1 { font-size: 1.3rem !important; }
+  .pred-label { font-size: 1.4rem; }
+  .hero-subtitle { font-size: 0.8rem; }
+}
+
+/* ── Fix hero subtitle centering on all sizes ── */
+.hero-section { display: flex; flex-direction: column; align-items: center; }
+.hero-subtitle {
+  text-align: center !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+}
+
+/* ── Streamlit main block max width ── */
+.main .block-container {
+  max-width: 1100px !important;
+  padding-left: 1.5rem !important;
+  padding-right: 1.5rem !important;
+  padding-top: 1rem !important;
+}
+
+/* ── Make columns stack on mobile ── */
+@media (max-width: 600px) {
+  [data-testid="stHorizontalBlock"] {
+    flex-direction: column !important;
+  }
+  [data-testid="stHorizontalBlock"] > div {
+    width: 100% !important;
+    min-width: 100% !important;
+    flex: none !important;
+  }
+}
+
+/* ── Spinner / Loading animation ── */
+.stSpinner > div {
+  border-color: var(--cyan) transparent transparent transparent !important;
+}
+
+/* ── Images responsive ── */
+img, [data-testid="stImage"] img {
+  max-width: 100% !important;
+  height: auto !important;
+  border-radius: 12px;
+}
+
+/* ── Number inputs: full width on small screens ── */
+@media (max-width: 600px) {
+  .stNumberInput, .stSelectbox, .stSlider, .stCheckbox {
+    width: 100% !important;
+  }
+}
+
+/* ── Alert / Error boxes — better formatting ── */
+[data-testid="stAlert"] {
+  border-radius: 12px !important;
+  font-size: 0.875rem !important;
+}
+[data-testid="stAlert"] p { margin: 0 !important; line-height: 1.5 !important; }
+
+/* ── Dataframe / Table ── */
+@media (max-width: 768px) {
+  .stDataFrame { font-size: 0.78rem !important; }
+}

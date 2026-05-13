@@ -1,0 +1,66 @@
+Diabetic_Meal_Analyzer/
+├── app/
+│   ├── assets/
+│   │   ├── animations/
+│   │   ├── bg.jpg
+│   │   └── logo.png
+│   ├── components/
+│   │   ├── charts.py
+│   │   ├── metrics.py
+│   │   ├── prediction_card.py
+│   │   └── uploader.py
+│   ├── pages/
+│   │   ├── 1_Image_Model.py
+│   │   ├── 2_Nutrition_Model.py
+│   │   ├── 3_Clinical_Model.py
+│   │   └── 4_Fusion_Model.py
+│   ├── styles/
+│   │   └── style.css
+│   ├── utils/
+│   │   ├── inference.py
+│   │   ├── preprocessing.py
+│   │   └── visualization.py
+│   └── app.py
+├── data/
+│   ├── images/
+│   │   ├── dangerous/
+│   │   ├── risky/
+│   │   ├── safe/
+│   ├── metadata/
+│   │   ├── clinical_all_metadata.csv
+│   │   ├── clinical_test_metadata.csv
+│   │   ├── image_test_metadata.csv
+│   │   └── nutrition_test_metadata.csv
+│   └── Diabetic Meal Nutrition Dataset.csv
+├── models/
+│   ├── clinical/
+│   │   ├── clinical_classifier.pth
+│   │   ├── clinical_encoder.pth
+│   │   └── clinical_scaler.pkl
+│   ├── fusion/
+│   │   └── fusion_model.pth
+│   ├── image/
+│   │   ├── image_classifier.pth
+│   │   └── image_encoder.pth
+│   ├── nutrition/
+│       ├── nutrition_classifier.pth
+│       ├── nutrition_encoder.pth
+│       └── nutrition_scaler.pkl
+├── notebooks/
+│   ├── 01-diameal-ai-multimodal-dataset-audit-and-preproc.ipynb
+│   ├── 02-multimodal-preprocessing-pipeline.ipynb
+│   ├── 03-image-only-modeling.ipynb
+│   ├── 04-nutrition-only-deep-learning-modeling.ipynb
+│   ├── 05-clinical-only-deep-learning-modeling.ipynb
+│   └── 06-multimodal-fusion-modeling.ipynb
+├── reports/
+│   ├── confusion_matrix.png
+│   ├── metrics.json
+│   └── training_curves.png
+├── src/
+│   ├── data_preprocessing.py
+│   └── scraper.py
+├── README.md
+├── directory-tree.txt
+├── requirements.txt
+└── run_app.bat

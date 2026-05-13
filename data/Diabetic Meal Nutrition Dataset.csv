@@ -1,0 +1,526 @@
+meal_name,calories,carbs,fat,protein,sugar,fiber,sodium,cholesterol,saturatedFat,unsaturatedFat,label,image_path
+Pasta Salad,400.0,39.0,25.0,8.0,8.0,4.0,1904.0,risky,dataset\images\risky\8733adcfa9bcdd82a1faa90ee20ffae0.jpg
+Avocado Salad,126.0,10.0,10.0,2.0,3.0,6.0,9.0,safe,dataset\images\safe\72038c4876e406b274206fa22354da86.jpg
+Green Grape Salad,479.0,60.0,27.0,6.0,55.0,4.0,104.0,dangerous,dataset\images\dangerous\61f0a77c19e6a586affaffb716e65c84.jpg
+Crab Salad,331.0,24.0,22.0,9.0,,1.0,1374.0,risky,dataset\images\risky\96788a4c338fa50636a7116694765104.jpg
+Beet Salad with Goat Cheese,348.0,25.0,26.0,5.0,21.0,3.0,108.0,risky,dataset\images\risky\1e3393d5a01da36a44b7089e8a412f8f.jpg
+Best Chicken Salad,779.0,8.0,63.0,44.0,2.0,3.0,403.0,safe,dataset\images\safe\6d99eff7fb3fd01c8614f5d22ffdd5a3.jpg
+Cucumber Salad,99.0,25.0,0.0,1.0,22.0,1.0,4.0,risky,dataset\images\risky\7ee3943590f6e3041bae798511581b01.jpg
+Watergate Salad,173.0,25.0,7.0,1.0,18.0,1.0,180.0,risky,dataset\images\risky\1430debdc1e0ca9a2e7702755a271f5c.jpg
+Fruity Curry Chicken Salad,229.0,12.0,14.0,15.0,9.0,2.0,188.0,safe,dataset\images\safe\1d39f9d8924a8668da0578a2a0ef0a22.jpg
+Cranberry Jell-O Salad,123.0,23.0,3.0,1.0,21.0,1.0,62.0,risky,dataset\images\risky\b99118412245854b5656b32bdc761c49.jpg
+Ham Salad,230.0,1.0,22.0,8.0,1.0,0.0,579.0,safe,dataset\images\safe\1fd7c9419a0fb001bf8ed5e0fa0b6fb9.jpg
+Quick Tuna Salad,142.0,4.0,6.0,17.0,4.0,0.0,240.0,safe,dataset\images\safe\beafa81912562701ce88e18897021e54.jpg
+Green Pea Salad,255.0,11.0,22.0,6.0,5.0,3.0,287.0,safe,dataset\images\safe\863d520ec6cbf060f8484242b5adc0cc.jpg
+Greek Pasta Salad,307.0,19.0,24.0,5.0,3.0,2.0,258.0,safe,dataset\images\safe\c281773bacf8bd797b29ae6a3426d13a.jpg
+Spinach Pasta Salad,334.0,42.0,17.0,9.0,5.0,5.0,1167.0,risky,dataset\images\risky\79069a06603a4623d39bceeee632d729.jpg
+Roquefort Pear Salad,426.0,33.0,32.0,8.0,21.0,7.0,654.0,risky,dataset\images\risky\8c17bdd9ecfaf0c92eb68a7a217aa0e6.jpg
+Pistachio Salad,159.0,29.0,5.0,1.0,24.0,0.0,133.0,risky,dataset\images\risky\9da589f9d1106270c5a633b21d4ab878.jpg
+Old-Fashioned Potato Salad,206.0,31.0,8.0,6.0,6.0,4.0,335.0,risky,dataset\images\risky\e70a229bb8d24db0737f462cd6d7a24c.jpg
+Tomato Mozzarella Salad,199.0,6.0,15.0,10.0,4.0,1.0,338.0,safe,dataset\images\safe\28a8e76e05621b51b119993807c91f07.jpg
+Spinach Salad with Peaches and Pecans,253.0,11.0,23.0,3.0,7.0,3.0,132.0,safe,dataset\images\safe\0aff6f983fdbc6d86ff67fcbb4316feb.jpg
+Avocado Egg Salad,284.0,9.0,25.0,8.0,3.0,5.0,189.0,safe,dataset\images\safe\a3dea644c0571a70381ad8c32064d0eb.jpg
+Best Bean Salad,167.0,24.0,7.0,4.0,9.0,5.0,412.0,risky,dataset\images\risky\fd7ffc511b5346c2fc5999bc6629b446.jpg
+The Best Chicken Salad Ever,103.0,3.0,6.0,8.0,3.0,0.0,141.0,safe,dataset\images\safe\64335a16539265d4464095248d1dadfa.jpg
+Caprese Salad with Balsamic Reduction,580.0,35.0,39.0,22.0,32.0,2.0,331.0,dangerous,dataset\images\dangerous\f965c80e2e8a24d3bce1967bda7cd217.jpg
+Garden Pasta Salad,385.0,43.0,21.0,8.0,,3.0,1174.0,risky,dataset\images\risky\dd01d8ffe66bebcde356386c3d62a4cf.jpg
+No-Mayonnaise Ranch Dressing,32.0,2.0,3.0,1.0,1.0,,43.0,safe,dataset\images\safe\b49de3dfa785b0919a75c37d0aeb1132.jpg
+Winter Fruit Salad with Poppyseed Dressing,277.0,21.0,21.0,5.0,14.0,2.0,201.0,risky,dataset\images\risky\b21105db38610f1d5f6066e8ff641ddf.jpg
+Lemon Poppyseed Dressing,139.0,7.0,13.0,0.0,6.0,0.0,108.0,safe,dataset\images\safe\2af74b27ec55f679229cc2156ed14c78.jpg
+Egg Salad with Olives,349.0,2.0,33.0,13.0,1.0,0.0,441.0,safe,dataset\images\safe\ab9c3c696ca8fdc5025b5f2356e2a412.jpg
+Magical Egg Salad,366.0,11.0,29.0,16.0,6.0,0.0,828.0,safe,dataset\images\safe\5b3c8e72d02cc9468a3d2e7576b6bc2a.jpg
+Easy Egg Salad,83.0,1.0,5.0,7.0,1.0,0.0,141.0,safe,dataset\images\safe\e4ae5dfe172e9f9d5de4247eff00b1c8.jpg
+Awesome Egg Salad with a Kick,174.0,7.0,11.0,12.0,4.0,0.0,514.0,safe,dataset\images\safe\8af4233efff62351d56750cd56596a38.jpg
+Polish Egg Salad,204.0,3.0,19.0,7.0,1.0,0.0,192.0,safe,dataset\images\safe\9d1c3ccc1bd8e440754a18d292811c9e.jpg
+Deviled Egg Salad,146.0,1.0,13.0,7.0,1.0,0.0,217.0,safe,dataset\images\safe\bc899712bf0243740d2e4c527a1d9b13.jpg
+My Favorite No-Mayo Egg Salad,187.0,5.0,13.0,14.0,2.0,1.0,159.0,safe,dataset\images\safe\429897bf4336b51420d4d0f495be41fa.jpg
+The Cheesecake Factory Santa Fe Salad,976.0,67.0,59.0,50.0,20.0,13.0,2101.0,dangerous,dataset\images\dangerous\6dde51a1e27564167551127b8cece4f8.jpg
+Classic Macaroni Salad,390.0,49.0,19.0,7.0,16.0,3.0,529.0,risky,dataset\images\risky\6b570383f830a4daf9b32360fb6a248e.jpg
+Our Favorite Balsamic Vinaigrette,133.0,3.0,14.0,0.0,2.0,0.0,38.0,safe,dataset\images\safe\e3f167af8725b31336b25e517228c007.jpg
+Homemade Ranch Dressing,153.0,1.0,17.0,1.0,0.0,,134.0,safe,dataset\images\safe\9e985a2e4ff7b4dac67607a7af424740.jpg
+Simple Italian Salad Dressing,208.0,1.0,23.0,,1.0,,233.0,safe,dataset\images\safe\dd9905e10d412e6651090d7f63f184db.jpg
+Italian Dressing Mix,8.0,2.0,0.0,0.0,,0.0,1094.0,safe,dataset\images\safe\f96b35d95171c0406b629ca07c79cfbf.jpg
+Hearts of Palm and Avocado Salad,282.0,20.0,22.0,7.0,,10.0,1226.0,risky,dataset\images\risky\136274d5809fc08c4a34aa429ab210de.jpg
+Jen&#39;s Heavenly Egg Salad,212.0,3.0,18.0,10.0,1.0,1.0,223.0,safe,dataset\images\safe\8415a2c1bc4066f30131a67db0959edb.jpg
+Honey Dijon Balsamic Vinaigrette,138.0,5.0,14.0,,4.0,,97.0,safe,dataset\images\safe\6ea033bd35a79f5494adf1f73a8ff3ee.jpg
+Bok Choy Ramen Salad,618.0,50.0,44.0,10.0,25.0,5.0,1102.0,dangerous,dataset\images\dangerous\d079720be6512d5de052f7b019fa2c20.jpg
+Rachel&#39;s Cranberry Chicken Salad,384.0,16.0,30.0,14.0,11.0,2.0,187.0,safe,dataset\images\safe\4ee434bb8a67655bd39fc7d01cd29778.jpg
+Spicy Mango Salad with Jalapeno,71.0,18.0,0.0,1.0,15.0,2.0,3.0,safe,dataset\images\safe\7f2272e44be997c2783241bacfbc1608.jpg
+Holiday Ambrosia Salad,205.0,34.0,7.0,3.0,22.0,1.0,101.0,risky,dataset\images\risky\c098faeb6ab42ab26349d6d063f0be3f.jpg
+Grandma&#39;s Salad Dressing,90.0,5.0,8.0,0.0,5.0,0.0,81.0,safe,dataset\images\safe\074025adf9723ce1bc3d2d02b931f464.jpg
+Spinach and Strawberry Salad,235.0,23.0,16.0,4.0,17.0,4.0,69.0,risky,dataset\images\risky\b1936c5ca3c9c5848fda5eff830f1ad5.jpg
+All-American Loaded Baked Potato Salad,434.0,35.0,27.0,13.0,7.0,4.0,1162.0,risky,dataset\images\risky\9f8f7259a8050ec6ec900d099e052a80.jpg
+Joses&#39;s Zucchini Salad,188.0,25.0,10.0,2.0,21.0,2.0,619.0,risky,dataset\images\risky\aab8926d3c940f0b17d4ac13a72271a9.jpg
+Italian Leafy Green Salad,110.0,7.0,9.0,1.0,3.0,2.0,15.0,safe,dataset\images\safe\9ea686af41f7394e7925ec542cda8126.jpg
+Green Salad with Cranberry Vinaigrette,219.0,6.0,19.0,7.0,1.0,3.0,405.0,safe,dataset\images\safe\7f0b211b17a708f442eb21708dfffd90.jpg
+Great Green Salad,326.0,11.0,30.0,7.0,2.0,6.0,562.0,safe,dataset\images\safe\2e5ace12568d359d25a23108a5bd2a30.jpg
+"Orange, Walnut, Gorgonzola and Mixed Greens Salad with Fresh Citrus Vinaigrette",368.0,23.0,30.0,5.0,17.0,3.0,128.0,risky,dataset\images\risky\19b2702cc9328a06bc7c6218842bb155.jpg
+Twenty-Four Hour Salad,640.0,12.0,59.0,17.0,8.0,2.0,1015.0,safe,dataset\images\safe\651df69c6e849eb236f8fb9f9a0d36cb.jpg
+Honey-Balsamic Vinaigrette,102.0,11.0,7.0,0.0,11.0,,42.0,safe,dataset\images\safe\76f4e7106de1343b22e097fee30596db.jpg
+Winter Green Salad,421.0,44.0,28.0,8.0,23.0,12.0,394.0,risky,dataset\images\risky\518a5f6a591f9c688daead9682962cdd.jpg
+Green Pea Salad With Cheddar Cheese,386.0,21.0,28.0,14.0,6.0,7.0,948.0,risky,dataset\images\risky\b56e0aed77652edb5a3e3d97b7c4810e.jpg
+Green Bean Salad,312.0,45.0,15.0,4.0,31.0,5.0,714.0,dangerous,dataset\images\dangerous\3e3db6020c0ce6be503d12a38619056f.jpg
+Sugar Glazed Walnuts,269.0,23.0,20.0,5.0,20.0,2.0,1.0,risky,dataset\images\risky\64e00faebab86f0d5954ac746beb2de4.jpg
+Sesame Broccoli Salad,78.0,8.0,5.0,3.0,3.0,3.0,254.0,safe,dataset\images\safe\18b9b59bc70c79c12bf84e304949f07d.jpg
+Apple Almond Crunch Salad,241.0,20.0,16.0,7.0,8.0,3.0,610.0,risky,dataset\images\risky\6066302c8bf31261f3705599c98f4a8e.jpg
+"Marinated Green Beans with Olives, Tomatoes, and Feta",183.0,11.0,14.0,6.0,3.0,4.0,597.0,safe,dataset\images\safe\74c26de120a1ea01f93eb2ecf116d009.jpg
+Citrus-Basil Vinaigrette,140.0,6.0,14.0,0.0,5.0,0.0,292.0,safe,dataset\images\safe\a03765d9a766712942a0350bf38cacdd.jpg
+Strawberry Avocado Salad,610.0,44.0,50.0,6.0,30.0,12.0,23.0,dangerous,dataset\images\dangerous\5112415e4955b3af155d23704d95b501.jpg
+Cold Green Bean Salad,184.0,11.0,16.0,1.0,7.0,2.0,1213.0,safe,dataset\images\safe\904698952bb3c295b8319c038a813af3.jpg
+Sweet Dijon Salad Dressing,46.0,1.0,5.0,,,,125.0,safe,dataset\images\safe\7788b6c0ad67f017f9dd38143f41516e.jpg
+Baby Greens with a Warm Gorgonzola Dressing,362.0,12.0,33.0,6.0,9.0,1.0,634.0,safe,dataset\images\safe\578dbb50cdff3ec87114e461756ca7b2.jpg
+Pear and Blue Cheese Salad,397.0,25.0,30.0,8.0,18.0,3.0,631.0,risky,dataset\images\risky\a28c70cb9f6e672bf3a10e27730176f2.jpg
+Lemon Pepper Cod,236.0,3.0,12.0,31.0,,1.0,105.0,safe,dataset\images\safe\169e680e3361ddf0e79a072d3f394a3a.jpg
+ESER&#39;s Balsamic Salad Dressing,94.0,4.0,9.0,0.0,3.0,0.0,68.0,safe,dataset\images\safe\f1afc34afecdb430a40c31efb8cd36c4.jpg
+Blueberry Walnut Salad,128.0,18.0,6.0,3.0,13.0,3.0,420.0,safe,dataset\images\safe\fe93573aad01585901e546b3b4aa04ea.jpg
+Cheesy Baked Salmon,515.0,3.0,33.0,48.0,1.0,1.0,327.0,safe,dataset\images\safe\1a72c477063fca762bf2f838bd8b3ebe.jpg
+Goat Cheese Salmon,247.0,1.0,16.0,23.0,0.0,,189.0,safe,dataset\images\safe\0c14b5595ca96797370fde870c69fb88.jpg
+Paleo Pecan-Maple Salmon,350.0,13.0,23.0,24.0,10.0,2.0,107.0,safe,dataset\images\safe\c782eea5c5c4f4dec39150b96974fff8.jpg
+Stephan&#39;s Broiled Salmon Pesto,917.0,13.0,67.0,63.0,0.0,5.0,851.0,safe,dataset\images\safe\ee313171df6cd40d8c435d250a2e6e61.jpg
+Delicious Salmon,318.0,16.0,17.0,24.0,14.0,0.0,1514.0,safe,dataset\images\safe\eab6aa6f8f37e2e41e57a780d0cef7df.jpg
+Spicy Garlic Salmon,345.0,3.0,23.0,30.0,1.0,1.0,561.0,safe,dataset\images\safe\b8584bf437c74751d902825cd8e2400e.jpg
+Pepper-Honey Cedar Plank Salmon,484.0,47.0,17.0,37.0,45.0,1.0,893.0,dangerous,dataset\images\dangerous\3031f959a82a2b597e05360059baa488.jpg
+Easy 5-Ingredient Salmon,304.0,3.0,16.0,37.0,1.0,1.0,402.0,safe,dataset\images\safe\33015cff49df6fe72850b98c7a1bf715.jpg
+Melt-in-Your-Mouth Broiled Salmon,531.0,4.0,40.0,36.0,1.0,1.0,772.0,safe,dataset\images\safe\4d29673fec8b6647608ccecdaf35c28d.jpg
+Lemon-Pepper Salmon,239.0,1.0,17.0,20.0,0.0,0.0,892.0,safe,dataset\images\safe\3e2f7a713059d3de0463d4422a174fd7.jpg
+Pan-Seared Salmon,371.0,2.0,25.0,34.0,,1.0,300.0,safe,dataset\images\safe\af8889a13bb707753c40ae51e624da8f.jpg
+Balsamic-Glazed Salmon Fillets,288.0,7.0,16.0,29.0,5.0,,171.0,safe,dataset\images\safe\f4fc26533f9c4deb5dd19bfa704314bc.jpg
+Chef John&#39;s Baked Lemon Pepper Salmon,488.0,7.0,28.0,50.0,1.0,1.0,784.0,safe,dataset\images\safe\2690b006c0fd3a6664adb628c63ee42d.jpg
+Salmon Loaf,293.0,8.0,16.0,28.0,2.0,0.0,536.0,safe,dataset\images\safe\6aa882069b336215b65122882f0c2d64.jpg
+Easy Salmon Croquettes,435.0,12.0,31.0,28.0,1.0,3.0,360.0,safe,dataset\images\safe\897599c38ebff6edf1d98fd9fdc5af72.jpg
+Teriyaki Salmon,900.0,8.0,63.0,72.0,6.0,1.0,1031.0,safe,dataset\images\safe\b509939832a3e51b62c44b006a06c20c.jpg
+Salmon with Brown Sugar Glaze,330.0,15.0,16.0,29.0,13.0,,310.0,safe,dataset\images\safe\b1760f4c560ccbc5b53ea3c306a5633c.jpg
+Smoked Salmon Spread,164.0,1.0,14.0,8.0,,,340.0,safe,dataset\images\safe\2bee98a4737cba0a254d547dc58b8180.jpg
+Maple Salmon,265.0,14.0,12.0,23.0,12.0,0.0,633.0,safe,dataset\images\safe\3a9a1c80b9fe5cc92d99265bd4d8a784.jpg
+Anne&#39;s Fabulous Grilled Salmon,432.0,9.0,22.0,49.0,6.0,1.0,278.0,safe,dataset\images\safe\358c6555152826e536eee6993b984eed.jpg
+Candied Salmon,398.0,43.0,15.0,23.0,39.0,1.0,117.0,dangerous,dataset\images\dangerous\ca13c9a1b25b6ef86fad353c0176a288.jpg
+Baked Dijon Salmon,422.0,18.0,29.0,24.0,7.0,2.0,480.0,safe,dataset\images\safe\77e67ad075902182700a054dac3decc5.jpg
+Lemon Herb Grilled Salmon,412.0,2.0,26.0,42.0,1.0,0.0,299.0,safe,dataset\images\safe\614aba0bc2a0f5cbc387c31d023d4bbe.jpg
+Pistachio-Crusted Salmon,459.0,7.0,32.0,36.0,1.0,2.0,322.0,safe,dataset\images\safe\61970eb73292c72625e46762e8395f76.jpg
+Baked Salmon Fillets Dijon,331.0,8.0,22.0,25.0,0.0,0.0,553.0,safe,dataset\images\safe\a7ebb79055c072525b65fbf43515fad2.jpg
+Baked Salmon with Coconut Crust,264.0,12.0,14.0,24.0,2.0,1.0,150.0,safe,dataset\images\safe\2186f32f4db82c2eb930fad044e55cd4.jpg
+Alaska Salmon Bake with Pecan Crunch Coating,368.0,16.0,22.0,26.0,6.0,2.0,353.0,safe,dataset\images\safe\5f7ff8531f2e7a432e4cb4c633509481.jpg
+Baked Salmon and Rice,355.0,30.0,14.0,26.0,1.0,3.0,185.0,risky,dataset\images\risky\76804ce2730b968f32c9fb7a76ed2412.jpg
+Parchment Baked Salmon,175.0,6.0,7.0,25.0,,3.0,48.0,safe,dataset\images\safe\4ffc96e0622c313a768f9bd784d8e156.jpg
+Best Baked Salmon,613.0,3.0,52.0,36.0,0.0,1.0,1235.0,safe,dataset\images\safe\74f6ae5960069b56b2924343086d740d.jpg
+Super Easy Salmon Cakes,281.0,26.0,12.0,16.0,0.0,1.0,570.0,risky,dataset\images\risky\ed73f00826d6104433d29823388db7e2.jpg
+Salmon with Dill,262.0,1.0,18.0,23.0,0.0,0.0,254.0,safe,dataset\images\safe\c946349f9bf6a964d8bfb010fd3eb722.jpg
+Baked Salmon in Foil,429.0,6.0,26.0,42.0,2.0,1.0,131.0,safe,dataset\images\safe\96888d4f63b08e5a936f9df817eb6fbe.jpg
+Cheesy Pasta Alfredo with Salmon,571.0,48.0,29.0,30.0,3.0,3.0,949.0,risky,dataset\images\risky\59a25ff4001c850e15c7c78d2df9747b.jpg
+Garlic and Dill Salmon,329.0,2.0,22.0,30.0,0.0,0.0,327.0,safe,dataset\images\safe\a8a3cd0890514b2200244a7e490ece12.jpg
+Lemon-Rosemary Salmon,257.0,6.0,18.0,21.0,,3.0,1017.0,safe,dataset\images\safe\bc1e22b443dc03b94cfec1f8a19a73ba.jpg
+Best Salmon Bake,386.0,5.0,22.0,40.0,2.0,2.0,407.0,safe,dataset\images\safe\85099f0fbce8df9a7c2d20d05f5aa430.jpg
+Curried Salmon Bake,394.0,3.0,28.0,31.0,0.0,,134.0,safe,dataset\images\safe\45193d943f4398c062d39fe9d072aa57.jpg
+Baked Salmon with Lemony Orzo and Basil-Bacon Peas,702.0,60.0,30.0,51.0,2.0,8.0,1278.0,dangerous,dataset\images\dangerous\6fdc6999e92fb83bacc4127ad46878c2.jpg
+Asian Salmon,388.0,40.0,12.0,28.0,2.0,1.0,279.0,risky,dataset\images\risky\7b309156b2a1a7c70fc6be2c6309dd01.jpg
+Baked Salmon with Tropical Rice,606.0,88.0,15.0,27.0,11.0,4.0,198.0,dangerous,dataset\images\dangerous\bb376393b2633be4599b19256f280d79.jpg
+Paper Salmon,333.0,3.0,22.0,29.0,1.0,1.0,95.0,safe,dataset\images\safe\4ee134c264c22bdcf7057e7a47322ddc.jpg
+Yin-Yang Salmon,383.0,22.0,21.0,26.0,21.0,0.0,598.0,risky,dataset\images\risky\7910eb1a0bb109efdde31f59273bb31f.jpg
+Grilled Fish Steaks,554.0,2.0,44.0,36.0,0.0,1.0,1259.0,safe,dataset\images\safe\269cf6e4340de5afbd002905d8865d0a.jpg
+Best Grilled Fish Tacos,416.0,39.0,19.0,23.0,7.0,6.0,644.0,risky,dataset\images\risky\50fb558d6bee06199ad331c2e273528d.jpg
+Morgan&#39;s Grilled Fish,405.0,5.0,30.0,30.0,0.0,3.0,84.0,safe,dataset\images\safe\f2a1673fe887c34489fb1b5e3106c93b.jpg
+Fiery Fish Tacos with Crunchy Corn Salsa,351.0,40.0,10.0,29.0,4.0,8.0,2416.0,risky,dataset\images\risky\a172abd40da34ab8cd66b087b12bdd53.jpg
+Grilled Swordfish with Rosemary,202.0,4.0,8.0,23.0,1.0,1.0,249.0,safe,dataset\images\safe\4e910185eddf7c0c03bce1c3ee841457.jpg
+Grilled Halibut with Cilantro Garlic Butter,276.0,3.0,13.0,35.0,0.0,1.0,174.0,safe,dataset\images\safe\43777d83c16cd2ea43c343cecd1ee80d.jpg
+Fish Tacos Ultimo,336.0,29.0,11.0,32.0,3.0,6.0,847.0,risky,dataset\images\risky\52604cb790d85921796cfb7cc0699d78.jpg
+Grilled Tilapia with Mango Salsa,634.0,33.0,40.0,36.0,25.0,4.0,697.0,risky,dataset\images\risky\84939ee906bf8870c02a332970e492af.jpg
+Spicy Lime and Dill Grilled Fish,369.0,4.0,19.0,44.0,1.0,1.0,760.0,safe,dataset\images\safe\ef41f783b3170add9da1aaa9beb48fbf.jpg
+Grilled Sea Bass,232.0,1.0,12.0,28.0,0.0,0.0,237.0,safe,dataset\images\safe\520b1194a04b3e41652a91dd6dfbfca5.jpg
+Eel Sauce,121.0,25.0,,1.0,23.0,0.0,1203.0,risky,dataset\images\risky\5d8fdd6b94eab61c319fb2d6683882ca.jpg
+Grilled Tuna Fish Steaks,171.0,3.0,8.0,21.0,0.0,0.0,993.0,safe,dataset\images\safe\aec7ed1bed4c38f087d317519aa9954d.jpg
+Baked Tilapia in Garlic and Olive Oil,217.0,4.0,12.0,24.0,1.0,1.0,74.0,safe,dataset\images\safe\47d71b37a8b11bfe98b762fd74ee1068.jpg
+Grilled Fish Fillet with Pesto Sauce,1302.0,3.0,124.0,43.0,0.0,1.0,1773.0,safe,dataset\images\safe\bfcf6d2b9f02db93d1ec64113138079c.jpg
+Grilled Fish Sandwiches for Two,713.0,72.0,28.0,43.0,7.0,5.0,1000.0,dangerous,dataset\images\dangerous\6b2c4056025ec729503e9c3d7e440b11.jpg
+Black Bean and Corn Salsa,115.0,8.0,9.0,1.0,2.0,1.0,150.0,safe,dataset\images\safe\abdf85d6cccfb3f62150392e30c172c2.jpg
+Lime-Marinated Grilled Salmon,311.0,2.0,20.0,30.0,0.0,0.0,144.0,safe,dataset\images\safe\67ea83d5207fd19c3b5bb97cb41d9280.jpg
+Oven-Roasted Asparagus,123.0,5.0,11.0,3.0,2.0,2.0,471.0,safe,dataset\images\safe\f8a19c74ac9a378cd7be54df1970ff6c.jpg
+Grilled Marinated Salmon,396.0,9.0,18.0,46.0,7.0,1.0,1002.0,safe,dataset\images\safe\854bf50535b0f1c649f0f14db9e23655.jpg
+Grilled Fish Tacos with Creamy Cilantro Coleslaw,237.0,21.0,13.0,11.0,3.0,6.0,456.0,risky,dataset\images\risky\41b35ce68b581b3154fb90bd00708ddb.jpg
+Yogurt Salad Dressing,19.0,2.0,0.0,2.0,2.0,,36.0,safe,dataset\images\safe\680a34e4df88c5e9678c50e769a713c5.jpg
+Chile Garlic BBQ Salmon,438.0,5.0,25.0,46.0,3.0,1.0,738.0,safe,dataset\images\safe\3ca20992f8643530847a9b0ccc093ef3.jpg
+Surf and Turf - Gulf Coast Style,649.0,4.0,53.0,37.0,2.0,1.0,1034.0,safe,dataset\images\safe\eaf9879a72134ff798f8d4acaf42dcfd.jpg
+Pan-Seared Chicken Breasts with Shallots,292.0,6.0,16.0,27.0,1.0,0.0,188.0,safe,dataset\images\safe\6ab3afe814ed8b8ab17cc015078f06c0.jpg
+Baked Split Chicken Breast,615.0,1.0,42.0,55.0,,0.0,570.0,safe,dataset\images\safe\f28a9b105556114283993bc653c5d394.jpg
+Simple Baked Chicken Breasts,191.0,0.0,10.0,25.0,,,1418.0,safe,dataset\images\safe\eac27106af841b8ec6d51ec1fc9e6e1d.jpg
+Simple Chicken Mayo with Parmesan and Bread Crumbs,272.0,6.0,16.0,26.0,1.0,0.0,273.0,safe,dataset\images\safe\1249934e91397366da8775daacad301d.jpg
+Apple Stuffed Chicken Breast,139.0,5.0,5.0,15.0,2.0,1.0,120.0,safe,dataset\images\safe\91b081631e38cd3ad4743ced28df1887.jpg
+Take The Night Off Slow Cooker Pineapple Chicken,377.0,20.0,12.0,46.0,19.0,0.0,224.0,risky,dataset\images\risky\8d3dbbddad4b339c335d33e07fe674ea.jpg
+Spinach Pesto Chicken Breasts,179.0,1.0,7.0,27.0,0.0,1.0,169.0,safe,dataset\images\safe\5bbf0677d7595bd4d22d9ef04b3fbf55.jpg
+Stuffed Tomato Basil Chicken,721.0,7.0,49.0,59.0,5.0,1.0,1850.0,safe,dataset\images\safe\f8a06981a5f05723ae14044004a8576f.jpg
+Quick Crispy Parmesan Chicken Breasts,271.0,10.0,14.0,28.0,0.0,0.0,463.0,safe,dataset\images\safe\e18dcdaf0158f87722df948e3e3c9318.jpg
+Balsamic Marinated Chicken Breasts,222.0,8.0,4.0,36.0,7.0,0.0,244.0,safe,dataset\images\safe\1032dd3233d70841acd61862723d7588.jpg
+Pan-Roasted Chicken Breasts,462.0,0.0,30.0,45.0,0.0,0.0,244.0,safe,dataset\images\safe\23e5d6fcf901fd569113781ca024de22.jpg
+Easy Mediterranean Baked Chicken Breast,501.0,4.0,33.0,47.0,1.0,0.0,191.0,safe,dataset\images\safe\7b5929927d03eff3d869ccb80feceddf.jpg
+Cream of Chicken Breasts,237.0,9.0,7.0,32.0,4.0,,607.0,safe,dataset\images\safe\1f0d318b86a0904c33271d08694fe227.jpeg
+Quick Chicken And Wine,225.0,1.0,12.0,23.0,0.0,,232.0,safe,dataset\images\safe\ac99f7426c88858fc3d797f976112323.jpg
+Savory Chicken Breasts,497.0,27.0,24.0,41.0,3.0,1.0,896.0,risky,dataset\images\risky\fac18611cb59292e411415e868acb4fe.jpg
+Basic Broiled Chicken Breasts,389.0,0.0,22.0,45.0,,0.0,1067.0,safe,dataset\images\safe\fe9cfcea8b8a2688722a9873d73e360c.jpg
+Pecan Breaded Chicken Breasts,447.0,15.0,30.0,30.0,7.0,3.0,700.0,safe,dataset\images\safe\d58cd6c9cb2937a10aadff34505b246b.jpg
+Crab Stuffed Chicken Breasts,478.0,16.0,23.0,49.0,3.0,2.0,1244.0,safe,dataset\images\safe\0496941ea63d1382cb3181ff79bf18f1.jpg
+Richard&#39;s Chicken Breasts,492.0,20.0,14.0,64.0,4.0,2.0,352.0,risky,dataset\images\risky\b36c25a3a0fd258625a263ec859a25b9.jpg
+Spinach Stuffed Chicken Breast,356.0,6.0,21.0,37.0,0.0,2.0,565.0,safe,dataset\images\safe\3eaf2ffa9c260e07a23bdf9297175ace.jpg
+Tender Tomato Chicken Breasts,326.0,36.0,8.0,30.0,12.0,7.0,1302.0,risky,dataset\images\risky\e0cb8816fd98fde8e662c0b154cb5ead.jpg
+Maria&#39;s Stuffed Chicken Breasts,578.0,26.0,26.0,58.0,11.0,6.0,1102.0,risky,dataset\images\risky\ee1ff2db7b3cf3f38874ff5e1e28a298.jpg
+Three-Ingredient Baked Chicken Breasts,227.0,,14.0,24.0,,,719.0,safe,dataset\images\safe\5a2ef69a7a71fefdaa9e82ca7535ff40.jpg
+Stuffed and Wrapped Chicken Breast,390.0,4.0,25.0,35.0,1.0,1.0,1196.0,safe,dataset\images\safe\fb7628eedb6d0218e18f9badd3488db4.jpg
+Chicken Tot Pies,564.0,44.0,33.0,29.0,5.0,6.0,1317.0,risky,dataset\images\risky\0769ad51c3122b909aea46caee1cbf08.jpg
+Melissa&#39;s Chicken Cacciatore,320.0,21.0,12.0,29.0,8.0,5.0,1428.0,risky,dataset\images\risky\f0b1fac809ef05dab12d03c9b873646d.jpg
+Marry Me Chicken,518.0,45.0,20.0,40.0,2.0,3.0,798.0,risky,dataset\images\risky\28081874008d010dff161b62716fdd99.jpg
+Juicy Grilled Chicken Breasts,139.0,3.0,2.0,27.0,1.0,0.0,78.0,safe,dataset\images\safe\553be71cd6ac8f720630459bb0e11e77.jpg
+Grilled Chicken Marinade,233.0,2.0,14.0,24.0,0.0,0.0,482.0,safe,dataset\images\safe\9160593657d1695d4e6a05568d1a4db4.jpg
+Easy Grilled Teriyaki Chicken,240.0,17.0,8.0,25.0,11.0,0.0,691.0,safe,dataset\images\safe\322315cf21d1067993231cb11216783e.jpg
+Honey Mustard Grilled Chicken,266.0,22.0,8.0,25.0,18.0,0.0,618.0,risky,dataset\images\risky\7dda1c21e3cc770543a69fffb67b52d9.jpg
+Asian Grilled Chicken,287.0,24.0,12.0,21.0,20.0,1.0,1372.0,risky,dataset\images\risky\087c375a000f83d16894bc7783973b3a.jpg
+Honey Grilled Chicken,269.0,24.0,9.0,25.0,23.0,0.0,101.0,risky,
+Spicy Grilled Chicken,242.0,1.0,15.0,25.0,0.0,0.0,446.0,safe,dataset\images\safe\8617fa63bf9ea02fda99b566414acb26.jpg
+Grilled Tandoori Chicken Thighs,349.0,5.0,21.0,34.0,3.0,1.0,618.0,safe,dataset\images\safe\2b33032d208ea7cfb39c960b60351cf7.jpg
+Cilantro-Lime Grilled Chicken,258.0,4.0,10.0,38.0,1.0,1.0,1925.0,safe,dataset\images\safe\8b2c7749b7bfbf5d9f7a2c33b1478ff4.jpg
+Grilled Chicken Pineapple Sliders,397.0,58.0,2.0,27.0,11.0,4.0,505.0,dangerous,dataset\images\dangerous\f953c748f5be87d9e6f89046769ad623.jpg
+Grilled Asian Chicken,217.0,11.0,8.0,26.0,9.0,0.0,961.0,safe,dataset\images\safe\be366fbd29815d43a18fe7ca0a1f001b.jpg
+Grilled Chicken Salad with Seasonal Fruit,567.0,23.0,46.0,18.0,19.0,2.0,428.0,risky,dataset\images\risky\435f1428b3ea032807ab0bd0e02349bb.jpg
+Grilled Rosemary Chicken Breasts,232.0,4.0,12.0,27.0,0.0,0.0,276.0,safe,dataset\images\safe\27a467242b3695710eb85d9853a09045.jpg
+Grilled Chicken with Peach Sauce,406.0,59.0,8.0,25.0,54.0,0.0,352.0,dangerous,dataset\images\dangerous\7563a946551504578bd09b05cebcfe20.jpg
+Lime-Tarragon Grilled Chicken,418.0,2.0,34.0,26.0,1.0,0.0,510.0,safe,dataset\images\safe\d857ab658d30c06fa84c908ad4c1ec00.jpg
+Grilled Chicken Adobo,255.0,11.0,7.0,37.0,7.0,1.0,2854.0,safe,dataset\images\safe\3b33b68346126246e8e215110f47e119.jpg
+Grill Master Chicken Wings,181.0,2.0,15.0,10.0,1.0,0.0,1154.0,safe,dataset\images\safe\ae9a301f572ae6fbfbfc60a9277495d9.jpg
+Grilled Greek Yogurt Marinated Chicken,523.0,6.0,30.0,55.0,3.0,1.0,590.0,safe,dataset\images\safe\2b40d4f84c67c602efd28d0facc0fcdb.jpg
+Grilled Chicken with Rosemary and Bacon,208.0,2.0,8.0,30.0,1.0,0.0,348.0,safe,dataset\images\safe\19aebfe682dc2437b89f6d66606f57d0.jpg
+Lemon Basil Grilled Chicken,170.0,1.0,7.0,24.0,0.0,0.0,154.0,safe,dataset\images\safe\1a6c14631e739f0cb03a2676a594738f.jpg
+Grilled Peanut Chicken,176.0,4.0,6.0,27.0,1.0,1.0,253.0,safe,dataset\images\safe\480091ae493ce864c25bf090f0baec4d.jpg
+Rosemary Lemon Grilled Chicken,331.0,2.0,18.0,40.0,0.0,1.0,221.0,safe,dataset\images\safe\b9b3ca871d9aab0d8c8b663c96fe1660.jpg
+Beer Lime Grilled Chicken,182.0,7.0,3.0,25.0,2.0,1.0,63.0,safe,dataset\images\safe\b6e0395b81ba9203ca7c9fe54fac902e.jpg
+Grilled Chicken and Herbs,294.0,1.0,12.0,44.0,,1.0,387.0,safe,dataset\images\safe\b1599128c251d5da6be3723d1844d055.jpg
+Black Beans and Rice,140.0,27.0,1.0,6.0,1.0,6.0,354.0,risky,dataset\images\risky\b79372f14d6634c7411d3c9502dd9d90.jpg
+Low-Carb Chicken Chili Casserole,275.0,6.0,18.0,23.0,4.0,1.0,764.0,safe,dataset\images\safe\f38e50f2df153b9bd3e4d9dbbfa5fc6c.jpg
+Turkey Spaghetti Zoodles,301.0,27.0,6.0,34.0,16.0,6.0,803.0,risky,dataset\images\risky\9d8ea260358c35c162af29910f4b5a13.jpg
+Easy Keto Taco Salad Bowl for 2,548.0,16.0,45.0,23.0,2.0,9.0,303.0,safe,dataset\images\safe\82b1f04141f2da0603c6c6327428fb23.jpg
+Low-Carb Salisbury Steak,536.0,8.0,43.0,30.0,3.0,1.0,1190.0,safe,dataset\images\safe\99b3a6794342cc0860cee1579451814d.jpg
+Low-Carb Zucchini Pasta,157.0,8.0,14.0,3.0,4.0,3.0,181.0,safe,dataset\images\safe\80b4cc0949a2175d3a474afe0ced5af6.jpg
+Low-Carb Bacon Cheeseburger Casserole,594.0,2.0,48.0,38.0,1.0,,1243.0,safe,dataset\images\safe\f9f9baae12e8eefd83176b69fad98304.jpg
+Low Carb Jambalaya,260.0,15.0,9.0,32.0,4.0,4.0,975.0,safe,dataset\images\safe\7253e598f4e83b5c279e374555a0f265.jpg
+Low-Carb Yellow Squash Casserole,228.0,7.0,20.0,9.0,1.0,3.0,419.0,safe,dataset\images\safe\1b2078ebcde8da0a1a69cfc8a59cedfd.jpg
+Low-Carb Cream of Mushroom Soup,443.0,8.0,44.0,6.0,3.0,1.0,1083.0,safe,dataset\images\safe\db29faa5cdd5931938e7abb975692a1c.jpg
+Zucchini Lasagna,424.0,15.0,27.0,30.0,8.0,3.0,1427.0,safe,dataset\images\safe\22282b0cb5b8421b15d3878562177dcd.jpg
+Skinny Spaghetti Squash Alfredo,477.0,43.0,23.0,28.0,10.0,0.0,1128.0,risky,dataset\images\risky\a2ccf2ae6f40120556d90f4ad01ee17b.jpg
+Slow Cooker Steak Salad with Cilantro Lime Dressing,278.0,13.0,19.0,17.0,3.0,5.0,421.0,safe,dataset\images\safe\ca8dc1841065fe76ee754ef8fafe9fb7.jpg
+Low-Carb &#34;Tacos&#34;,521.0,16.0,35.0,35.0,5.0,5.0,1062.0,safe,dataset\images\safe\96a0cfaffb4a69f239e6c1dd586cbdeb.jpg
+Easy Low-Carb Cauliflower Mac &#39;n Cheese,389.0,10.0,35.0,12.0,4.0,4.0,869.0,safe,dataset\images\safe\018cd603c9855ff7ac68203cda457948.jpg
+Lime Cilantro Cauliflower &#34;Rice&#34;,93.0,10.0,6.0,3.0,4.0,4.0,87.0,safe,dataset\images\safe\8f36810871d0b94856d5690f01b46b6d.jpg
+Zucchini Enchiladas,385.0,12.0,25.0,27.0,4.0,2.0,694.0,safe,dataset\images\safe\3236217a607b098cbec647512bb9cbf0.jpg
+Low-Carb Zuppa Toscana,349.0,17.0,23.0,20.0,6.0,4.0,2564.0,safe,dataset\images\safe\0024f587a07143cd64ee2748b770ba97.jpg
+No-Noodle Zucchini Lasagna,494.0,23.0,27.0,41.0,11.0,6.0,2200.0,risky,dataset\images\risky\24b117ba3c4188a5a9229f9689e5f5b4.jpg
+Paleo Cauliflower Rice,113.0,11.0,7.0,4.0,5.0,5.0,63.0,safe,dataset\images\safe\3f8802579265fb4092376001ba2bfb63.jpg
+Low-Carb Fauxtato Salad,315.0,10.0,28.0,10.0,5.0,4.0,410.0,safe,dataset\images\safe\ec38e6659fa0d8691d216c108f9cbeb2.jpg
+Low-Carb Cream of Broccoli Soup,258.0,6.0,23.0,9.0,1.0,2.0,458.0,safe,dataset\images\safe\15a23108874bbcfbef2e5e7b2cc01992.jpg
+Low-Carb Beef Cabbage Stew,372.0,9.0,23.0,32.0,5.0,2.0,612.0,safe,dataset\images\safe\af58e250ebf6b4187da8778f9f8949dc.jpg
+Instant Pot Bacon-Ranch Chicken Thighs,359.0,4.0,27.0,24.0,1.0,2.0,632.0,safe,dataset\images\safe\7bf6970c36c751ca4bbbdac60d8b9409.jpg
+Keto Jalapeno Popper Chicken Casserole,501.0,2.0,38.0,36.0,1.0,0.0,755.0,safe,dataset\images\safe\df98973858ef6ca1cd00406171b0b182.jpg
+Keto Beef Egg Roll Slaw,350.0,12.0,24.0,21.0,1.0,2.0,694.0,safe,dataset\images\safe\8d6e5c39f6af502d8d1a2034a3b32837.jpg
+Easy Keto Alfredo Sauce,531.0,4.0,54.0,10.0,0.0,0.0,392.0,safe,dataset\images\safe\0f76c38af54a1fc839677dc025f2ee67.jpg
+Keto Smothered Chicken Thighs,466.0,2.0,32.0,41.0,1.0,1.0,373.0,safe,dataset\images\safe\e20c3555c419772f9fa92f6723ded0c0.jpg
+Simple Cauliflower Keto Casserole,469.0,10.0,41.0,18.0,4.0,4.0,494.0,safe,dataset\images\safe\c97c462ff58a521efa00de3b87933847.jpg
+Keto Chicken Parmesan,442.0,6.0,25.0,47.0,3.0,1.0,1605.0,safe,dataset\images\safe\db1d31fd38edbec1d4e42d17456bf223.jpg
+Keto Sheet Pan Chicken Dinner,357.0,11.0,20.0,36.0,3.0,5.0,812.0,safe,dataset\images\safe\0f5fd3b9787dacac795f47ffd273a808.jpg
+Creamy Keto Taco Soup with Ground Beef,288.0,5.0,24.0,13.0,1.0,1.0,1310.0,safe,dataset\images\safe\1186cf23b3965fe13a8fd7b49af532f2.jpg
+Keto Smoky Chicken and Vegetable Sheet Pan Dinner,637.0,26.0,48.0,29.0,7.0,7.0,1178.0,risky,dataset\images\risky\3604df8dd1247aba935cfd199c27bbcc.jpg
+Keto Spinach-Artichoke Chicken,554.0,5.0,33.0,56.0,1.0,1.0,952.0,safe,dataset\images\safe\5544353342787b1eb3161a899108dc8e.jpg
+Keto Chicken-Broccoli Casserole,429.0,6.0,35.0,22.0,1.0,2.0,846.0,safe,dataset\images\safe\900daf1a2f31b9dcccff38419768af7f.jpg
+Keto Lasagna,479.0,12.0,30.0,39.0,6.0,2.0,1179.0,safe,dataset\images\safe\7b3c0260c39f1f486a2ba344c114ac87.jpg
+Best Low-Carb Keto Meatballs,301.0,4.0,22.0,22.0,3.0,1.0,476.0,safe,dataset\images\safe\af982832108dda3a67894aee8daac0fd.jpg
+Keto Chicken and Broccoli Casserole,353.0,4.0,30.0,20.0,1.0,2.0,271.0,safe,dataset\images\safe\81d9f841f45dc510b3c333ef59d970b6.jpg
+Keto Spaghetti Squash with Bacon and Blue Cheese,339.0,21.0,24.0,14.0,1.0,1.0,691.0,risky,dataset\images\risky\a59a25f9ef7c890b445165f8d117ac92.jpg
+Air Fryer Keto Pork Chops,365.0,3.0,17.0,47.0,1.0,1.0,516.0,safe,dataset\images\safe\270ca7222c48f5b7c24b2010354d5517.jpg
+Spicy Keto Chicken-and-Cheese Casserole,335.0,8.0,19.0,32.0,3.0,2.0,642.0,safe,dataset\images\safe\70edd15451e19f7871c63203bf892259.jpg
+Air Fryer Keto Chicken Wings,220.0,1.0,15.0,18.0,0.0,,187.0,safe,dataset\images\safe\46b1bae69815fa09e9c8cf9f538e4d63.jpg
+Cheesy Broccoli and Chicken Casserole,357.0,6.0,32.0,13.0,2.0,2.0,520.0,safe,dataset\images\safe\2d5bbe61071682224077e5edc97241b9.jpg
+Feta Cheese Turkey Burgers,318.0,4.0,22.0,26.0,2.0,1.0,800.0,safe,dataset\images\safe\9fb22602068f300acd4bcf1d3d7a6af1.jpg
+Aaron&#39;s Missouri Burger,529.0,44.0,27.0,28.0,22.0,2.0,717.0,risky,dataset\images\risky\30413d10c9d5c666c9c2b7828c3c4252.jpg
+Black Bean Turkey Burgers,238.0,16.0,10.0,24.0,0.0,3.0,817.0,safe,dataset\images\safe\4b51760bebe26fa3ed2bacc613e526cf.jpg
+Pineapple Bacon Burgers,946.0,23.0,72.0,47.0,18.0,1.0,978.0,risky,dataset\images\risky\472622db78ce75ed7b8b5d9351d20116.jpg
+Best Turkey Burgers,184.0,2.0,10.0,21.0,0.0,0.0,355.0,safe,dataset\images\safe\0fb01808cd99c348e9a983e0ab333f87.jpg
+Homemade Black Bean Veggie Burgers,198.0,33.0,3.0,11.0,2.0,10.0,607.0,risky,dataset\images\risky\2c01931d02d4574cc0c0a9307aa906f3.jpg
+Summer Chicken Burgers,587.0,34.0,32.0,41.0,7.0,6.0,637.0,risky,dataset\images\risky\a4cb04e71bdad9e8be25de28705f6156.jpg
+Firecracker Burgers,340.0,2.0,25.0,26.0,1.0,0.0,656.0,safe,dataset\images\safe\45516b980d1cd65f7b2031dc51d44713.jpg
+Caprese Burger,561.0,25.0,32.0,41.0,3.0,2.0,485.0,risky,dataset\images\risky\d8a19b276b45d71ca420bd692fbb8203.jpg
+Basil Burgers,419.0,25.0,22.0,28.0,1.0,2.0,561.0,risky,dataset\images\risky\213744a51899890f545bcb4a1e121434.jpg
+The Perfect Basic Burger,317.0,10.0,18.0,27.0,1.0,1.0,475.0,safe,dataset\images\safe\f7f3bb2db6aae0111b8825eee6ed419f.jpg
+The Twenty Dollar Burger,332.0,7.0,21.0,28.0,4.0,1.0,814.0,safe,dataset\images\safe\41bce71b4b563e3f23bc5c6b1ea46de2.jpg
+Natasha&#39;s Chicken Burgers,238.0,12.0,8.0,29.0,1.0,1.0,175.0,safe,dataset\images\safe\2e00cd82a317bb20a4226b421814b7ef.jpg
+Best of Everything Veggie Burgers,317.0,49.0,6.0,18.0,3.0,13.0,1704.0,risky,dataset\images\risky\6575c07db96a73444c4ee8595435c8c6.jpg
+Mushroom Veggie Burger,255.0,23.0,14.0,11.0,4.0,3.0,630.0,risky,dataset\images\risky\1efbff971ea5c326b6d5eb7f1f6727ba.jpg
+Venison Bacon Burgers,481.0,25.0,24.0,39.0,1.0,1.0,574.0,risky,dataset\images\risky\bbd0704ef6a8cac7af3a54b959a6a454.jpg
+Surprise Burgers,406.0,46.0,16.0,21.0,44.0,1.0,454.0,dangerous,dataset\images\dangerous\b06a2f8b09c1029a88bfc7de107dc968.jpg
+Asian-Style Turkey Burgers,197.0,5.0,10.0,23.0,1.0,1.0,598.0,safe,dataset\images\safe\1541f956388f12b99396d68c7b7ce739.jpg
+Goat Cheese and Spinach Turkey Burgers,278.0,2.0,15.0,32.0,0.0,1.0,207.0,safe,dataset\images\safe\517572f7e75db7ca506c61822102ac40.jpg
+Garlic and Ranch Turkey Burgers,219.0,8.0,10.0,24.0,2.0,0.0,796.0,safe,dataset\images\safe\8912c1d055caa93c8c64ae067f94eb19.jpg
+Chef John&#39;s Turkey Burger,301.0,5.0,16.0,34.0,1.0,1.0,1026.0,safe,dataset\images\safe\568dad56afb6518303f4f5facd4accf9.jpg
+Good Burger,383.0,28.0,21.0,21.0,21.0,1.0,421.0,risky,dataset\images\risky\4aac5ce2d1006debfbf97294e35ce5b3.jpg
+Beer Burgers,226.0,4.0,14.0,20.0,1.0,0.0,690.0,safe,dataset\images\safe\da179225cc48f58628a903eb5a73064b.jpg
+Smash Burgers,632.0,22.0,47.0,29.0,,1.0,781.0,risky,dataset\images\risky\bfd80376bef126e724c7869b6afb25dd.jpg
+Hot Shredded Chicken Sandwiches,367.0,31.0,17.0,23.0,1.0,1.0,707.0,risky,dataset\images\risky\1279e588f264c59565c5fb6a7229fce6.jpg
+Seafood Sandwich,478.0,40.0,30.0,13.0,10.0,2.0,1413.0,risky,dataset\images\risky\b89324cc2c6c14bf785dceb93283d43f.jpg
+Griddle-Style Philly Steak Sandwiches Recipe,741.0,77.0,26.0,50.0,8.0,6.0,2698.0,dangerous,dataset\images\dangerous\8cc527af1c63cd5c7cc536c6f6978c5a.jpg
+Egg Sandwich,318.0,27.0,16.0,17.0,3.0,1.0,839.0,risky,dataset\images\risky\0ebc6ff31b72bba73d7abf498eb63be1.jpg
+Sensational Steak Sandwich,908.0,79.0,41.0,56.0,10.0,5.0,2586.0,dangerous,dataset\images\dangerous\41eb18d08674d6b2be54fa7fcfec27d2.jpg
+Fried Egg Sandwich,386.0,28.0,23.0,17.0,5.0,1.0,970.0,risky,dataset\images\risky\c136da8cf105e0980631d9cc46c296e1.jpg
+"Peanut Butter, Mayonnaise, and Lettuce Sandwich",428.0,33.0,29.0,12.0,6.0,4.0,571.0,risky,dataset\images\risky\330f749c48ec18480140aadcc8985fba.jpg
+Barbecue Beef for Sandwiches,200.0,5.0,13.0,14.0,2.0,0.0,207.0,safe,dataset\images\safe\d2396f4f6243ca2acf36b3ca6d249a84.jpg
+Vietnamese Sandwich,627.0,72.0,12.0,55.0,6.0,3.0,908.0,dangerous,
+Mama&#39;s Best Broiled Tomato Sandwich,509.0,43.0,35.0,10.0,14.0,5.0,605.0,risky,dataset\images\risky\a93cf1de925a6f03d61cb757c47bca83.jpg
+Grilled Apple and Swiss Cheese Sandwich,371.0,34.0,19.0,17.0,11.0,5.0,338.0,risky,dataset\images\risky\55b0ee1f7c94283a148f9c429af25357.jpg
+Open-Faced Broiled Roast Beef Sandwich,397.0,23.0,19.0,34.0,4.0,2.0,1629.0,risky,dataset\images\risky\5048a26b927ed8e4199c532967043571.jpg
+Carrie&#39;s Garlic Pesto Tuna Salad Sandwiches,342.0,35.0,12.0,24.0,4.0,5.0,600.0,risky,dataset\images\risky\97f2ef6afeb9e0dd8d8c80715ca1afad.jpg
+Slow Cooker Barbecue Goose Sandwich,190.0,4.0,15.0,9.0,2.0,0.0,163.0,safe,dataset\images\safe\e9eb8e807122696c93b3daaf08ee4d56.jpg
+BBQ Chicken Sandwiches,662.0,51.0,29.0,48.0,20.0,3.0,956.0,dangerous,dataset\images\dangerous\45d392da10ba1799c16bf7cd37dee274.jpg
+Easy Steak Sandwich,1196.0,96.0,58.0,74.0,10.0,6.0,1972.0,dangerous,dataset\images\dangerous\1ec7057a977d295373b0c2ab1f1480f7.jpg
+Make-Ahead Baked Egg Sandwiches,576.0,29.0,41.0,22.0,8.0,2.0,843.0,risky,dataset\images\risky\64d126ae0300b14c50a9daf47f697ea4.jpg
+Italian Grilled Cheese Sandwiches,394.0,42.0,18.0,15.0,13.0,4.0,1032.0,risky,dataset\images\risky\b3c0f29e8686fb2a02a654cb9cf910ec.jpg
+Poor Man&#39;s Sandwich,361.0,31.0,22.0,14.0,6.0,6.0,971.0,risky,dataset\images\risky\6d2306a25c4470183c64f5f29285148e.jpg
+Lorraine&#39;s Club Sandwich,818.0,44.0,62.0,22.0,6.0,3.0,1874.0,risky,dataset\images\risky\f70fa33f437f4d2d008489402e040939.jpg
+Tom&#39;s Scrambled Egg Sandwich,485.0,28.0,34.0,17.0,4.0,1.0,857.0,risky,dataset\images\risky\6f8e51fa15d1f15b4c789b780e4a983e.jpg
+Harvey Ham Sandwiches,445.0,34.0,23.0,25.0,20.0,1.0,1721.0,risky,dataset\images\risky\5337d88fa550d81a2c58d08f97315708.jpg
+Grilled Peanut Butter and Banana Sandwich,437.0,57.0,19.0,17.0,21.0,9.0,422.0,dangerous,dataset\images\dangerous\8d6d0e78ffe2023634ba347f13f3a07f.jpg
+Eggplant Sandwiches,802.0,91.0,40.0,24.0,12.0,8.0,1460.0,dangerous,dataset\images\dangerous\38ab28df5d33294ff8b574177984a306.jpg
+Tasty Lentil Tacos,304.0,44.0,10.0,9.0,3.0,9.0,714.0,risky,dataset\images\risky\4ff216ad5516ac7356447b5f35f30be9.jpg
+Tofu Tacos,278.0,20.0,18.0,11.0,4.0,5.0,382.0,risky,dataset\images\risky\f1f0a18054cd56957ec563326a6c5641.jpg
+Shrimp Tacos,567.0,60.0,23.0,31.0,15.0,8.0,951.0,dangerous,dataset\images\dangerous\2c73ee5fa7f8c0b425afb7fca6c33cc1.jpg
+Avocado Tacos,279.0,33.0,16.0,5.0,2.0,10.0,111.0,risky,dataset\images\risky\f55702dbefc8dbf0e6812cc053642b17.jpg
+Chicken Tacos,401.0,30.0,21.0,25.0,8.0,4.0,435.0,risky,dataset\images\risky\d9dc3749d928d7125f11bad4268e0195.png
+Taco Rice,459.0,43.0,26.0,13.0,4.0,3.0,1392.0,risky,dataset\images\risky\52fbc86101b3427c8f2fad061df14705.jpg
+Simple Slow-Cooked Korean Beef Soft Tacos,456.0,40.0,22.0,24.0,15.0,4.0,697.0,risky,dataset\images\risky\09c24dadaf46068494548ed9086f6b9a.jpg
+Slow Cooker Chicken Tacos,71.0,2.0,1.0,11.0,1.0,,415.0,safe,dataset\images\safe\e7760560f17d1c3f060577c3f744f7cc.jpg
+Ground Beef with Homemade Taco Seasoning Mix,107.0,1.0,7.0,10.0,0.0,0.0,328.0,safe,dataset\images\safe\912657a87d5c940c23e26a83f15925b2.jpg
+Chipotle Shrimp Tacos,377.0,26.0,11.0,42.0,1.0,4.0,830.0,risky,dataset\images\risky\95e6eab32c9e26044011e8f08091a20f.jpg
+Taco Lasagna,475.0,28.0,29.0,27.0,4.0,4.0,1041.0,risky,dataset\images\risky\a2c514f0288630d1f88a4597cc23f937.jpg
+Slow Cooker Pulled Chicken Tacos,324.0,32.0,13.0,22.0,4.0,5.0,620.0,risky,dataset\images\risky\57f0197579a852e97e66760c319d291e.jpg
+Lime Chicken Soft Tacos,204.0,19.0,7.0,16.0,2.0,1.0,434.0,safe,dataset\images\safe\b2a0f7c3cf194ac193a642b9ff1cfc58.jpg
+Seven-Layer Taco Dip,66.0,4.0,5.0,2.0,1.0,1.0,178.0,safe,dataset\images\safe\2431195dd536f094fe80a1b018bf76b6.jpg
+Chicken Taco Filling,145.0,6.0,2.0,22.0,2.0,,695.0,safe,dataset\images\safe\eaa45c0bf18b0d139c5734f3d4e28b08.jpg
+Sarah&#39;s Easy Shredded Chicken Taco Filling,212.0,1.0,6.0,35.0,1.0,0.0,158.0,safe,dataset\images\safe\cc75e174ff1aab15185965bfd86d8ad7.jpg
+Anaheim Fish Tacos,273.0,30.0,5.0,28.0,3.0,5.0,286.0,risky,dataset\images\risky\ea4f0589aacd2749ef11c906b16e6969.jpg
+Quick-and-Easy Fish Tacos,385.0,26.0,29.0,8.0,3.0,3.0,428.0,risky,dataset\images\risky\0031c9e0aa947ce9db3bf2c48a7c4af3.jpg
+Fish Tacos,409.0,43.0,19.0,17.0,5.0,5.0,407.0,risky,dataset\images\risky\5022f46b3d304a8022da40051607e357.jpg
+Ground Beef for Tacos,371.0,16.0,24.0,21.0,10.0,1.0,1060.0,safe,dataset\images\safe\2c934d2a15bd67ad0e5349639624886d.jpg
+Spicy Dorito Taco Salad,561.0,34.0,40.0,18.0,16.0,4.0,844.0,risky,dataset\images\risky\7149ca58cd002f8f65e6d2b1414ce8d4.jpg
+Turkey and Yam Spicy Tacos,602.0,91.0,16.0,22.0,4.0,7.0,1182.0,dangerous,dataset\images\dangerous\62977ebf940f7c94e26c7e1d7a095054.jpg
+Taco Seasoning,5.0,1.0,0.0,0.0,0.0,0.0,235.0,safe,dataset\images\safe\c1df4515a8ac29ee210637b2970c4ebc.jpg
+Slow Cooker Taco Soup,362.0,38.0,16.0,18.0,9.0,9.0,1356.0,risky,dataset\images\risky\9c2464ddb566a57fb17bd1bd5d35b48e.jpg
+Dee&#39;s Roast Pork for Tacos,207.0,3.0,15.0,16.0,1.0,1.0,600.0,safe,dataset\images\safe\85ff4bd889abe3ae9b9b553d26b8c84a.jpg
+Grilled Pizza,314.0,45.0,11.0,8.0,,2.0,493.0,risky,dataset\images\risky\ac2be3c76410a5d28a6df73d5d9370a2.jpg
+Fast English Muffin Pizzas,327.0,30.0,14.0,21.0,2.0,1.0,839.0,risky,dataset\images\risky\e0aea7742f87d21a5de87919446ae32b.jpg
+Best Breakfast Pizza,340.0,16.0,22.0,21.0,3.0,0.0,811.0,safe,dataset\images\safe\5f2d6cf37d6dbc3d75468cce16988b42.jpg
+Grilled Zucchini Pizza,114.0,3.0,11.0,2.0,1.0,1.0,210.0,safe,dataset\images\safe\66421ac98dfdbf3e40d84bde5730b5f1.jpg
+Vegetable Pizza,467.0,21.0,39.0,9.0,4.0,1.0,741.0,risky,dataset\images\risky\f19643863869828b713783c45dbf6519.jpg
+Chicken Alfredo Pizza,411.0,43.0,18.0,18.0,3.0,2.0,517.0,risky,dataset\images\risky\b00ae0166174f0b908e6947fddeeb217.jpg
+Mexican Pizza,370.0,32.0,19.0,20.0,3.0,5.0,848.0,risky,dataset\images\risky\5052cdfec2ec54fc2c4d58bc6ac45999.jpg
+Gourmet Chicken Pizza,303.0,19.0,17.0,17.0,3.0,1.0,573.0,safe,dataset\images\safe\bdd6f27db0190f856b17dfeefe4d98c9.jpg
+No-Rise Pizza Dough,112.0,20.0,2.0,3.0,1.0,1.0,156.0,risky,dataset\images\risky\08419982fa14d93dc683694605c3d96e.jpg
+Valentino&#39;s Pizza Crust,131.0,21.0,4.0,3.0,1.0,1.0,195.0,risky,dataset\images\risky\30d3c0e4513d56f5c6037d965430cbfe.jpg
+Thin-Crust Pizza Dough,232.0,48.0,1.0,7.0,0.0,2.0,294.0,risky,dataset\images\risky\6d843f81111dccd230eeb08153bd5fea.jpg
+Double Crust Stuffed Pizza,410.0,33.0,21.0,22.0,4.0,2.0,1063.0,risky,dataset\images\risky\25352aacd99c5f8066f0554f54326340.jpg
+Satay Chicken Pizza,554.0,43.0,28.0,35.0,2.0,5.0,741.0,risky,dataset\images\risky\156264b7dc637d8cfbd70bf0964df622.jpg
+Allie&#39;s Mushroom Pizza,2260.0,371.0,57.0,59.0,9.0,16.0,3763.0,dangerous,dataset\images\dangerous\1e5a4674ac390f08ff0f3182879a90e1.jpg
+Jay&#39;s Signature Pizza Crust,119.0,22.0,2.0,3.0,0.0,1.0,157.0,risky,dataset\images\risky\cfe0803a1ca830d23bd063bf4e361938.jpg
+Pizza Casserole,387.0,18.0,25.0,20.0,5.0,3.0,903.0,safe,dataset\images\safe\0e996f28f3592f445d79bd8936687c39.jpg
+Amazing Whole Wheat Pizza Crust,167.0,33.0,2.0,6.0,1.0,4.0,236.0,risky,dataset\images\risky\67ae5c794bd3864d9fc5d5dd616dc723.jpg
+Reuben Pizza,207.0,6.0,15.0,12.0,4.0,1.0,698.0,safe,dataset\images\safe\6c9e4f8e204aa00bb23528b4abbca68e.jpg
+Arugula and Goat Cheese Pizza,266.0,20.0,16.0,12.0,3.0,1.0,475.0,risky,dataset\images\risky\6ef9c1a786e58356a9dd5d9eac66a5cf.jpg
+Personal Portobello Pizza,235.0,11.0,14.0,19.0,4.0,2.0,590.0,safe,dataset\images\safe\796b22d0f312d7d3d7346f187b02e997.jpg
+Brick-Oven Pizza (Brooklyn Style),145.0,19.0,5.0,6.0,0.0,1.0,213.0,safe,dataset\images\safe\03f2f46e34cf6fe5b5212fe6f3b02511.jpg
+Brie Cranberry and Chicken Pizza,865.0,92.0,35.0,48.0,42.0,3.0,1262.0,dangerous,dataset\images\dangerous\ee621bd975be951060f503408e8fedc3.jpg
+Easy Tortilla Pizza,833.0,37.0,43.0,71.0,5.0,5.0,1024.0,risky,dataset\images\risky\0901730145230cfc3f11f22670dbbbea.jpg
+Caramelized Onion and Gorgonzola Pizza,238.0,17.0,14.0,11.0,4.0,1.0,551.0,safe,dataset\images\safe\5452d2e5058771c271a55ec360b4c76c.jpg
+Buffalo Chicken and Ranch Wraps,527.0,39.0,24.0,36.0,2.0,2.0,1088.0,risky,dataset\images\risky\bfdfa61d9936c66ab772d929b66bd78f.jpg
+Turkey Wraps,457.0,37.0,28.0,24.0,3.0,6.0,1438.0,risky,dataset\images\risky\9f1b38dcff80f10f0fd18c91b7c8a0f0.jpg
+Chicken Salad Wraps,464.0,43.0,15.0,27.0,1.0,3.0,934.0,risky,dataset\images\risky\db62008ddc5699775bf09eb1627a79c6.jpg
+Chicken Wraps,245.0,19.0,11.0,17.0,17.0,1.0,2703.0,safe,dataset\images\safe\c17bef1c755b283ec41a19f55413a999.jpg
+Grilled Bacon Jalapeño Wraps,391.0,2.0,38.0,10.0,1.0,0.0,577.0,safe,dataset\images\safe\fb189149d33fb4b4c6df880bf9cd7b61.jpg
+Easy Snack Wraps,65.0,9.0,3.0,2.0,1.0,1.0,140.0,safe,dataset\images\safe\002b138e38849a586f49ad2572c92a82.jpg
+BLT Wraps,695.0,64.0,34.0,31.0,4.0,5.0,1788.0,dangerous,dataset\images\dangerous\41519031a409b8c00bf7190d75ddd3d8.jpg
+Bacon-Wrapped Chestnuts,172.0,15.0,11.0,3.0,12.0,1.0,366.0,safe,dataset\images\safe\eab2fc53ae1888fd49352462de91e3c9.jpg
+Chef John&#39;s Chicken Lettuce Wraps,212.0,11.0,11.0,18.0,5.0,2.0,333.0,safe,dataset\images\safe\bdb153a3b4242ace6202d0b9713d4175.jpg
+Simple Sweet and Spicy Chicken Wraps,488.0,45.0,23.0,27.0,7.0,4.0,791.0,risky,dataset\images\risky\d69b535fdec917a7314bb30164a44d8f.jpg
+"Chicken, Feta Cheese, and Sun-Dried Tomato Wraps",324.0,34.0,14.0,21.0,6.0,4.0,902.0,risky,dataset\images\risky\180555f3e204814e7e0b4afb848ce10a.jpg
+Easy Lettuce Wraps,,,,,,,,risky,dataset\images\risky\47c6f000a630ca24671f11d49165d9eb.jpg
+Quick Asian Lettuce Wraps,836.0,96.0,31.0,46.0,9.0,8.0,774.0,dangerous,dataset\images\dangerous\1df31d77e78391b9a0b10a00f2223642.jpg
+Make-Ahead Lunch Wraps,557.0,81.0,16.0,23.0,2.0,14.0,1312.0,dangerous,dataset\images\dangerous\35458a98e31a8b8fabd8efb9346d8897.jpg
+Warm Chicken Ranch Wraps,802.0,62.0,40.0,37.0,3.0,4.0,878.0,dangerous,dataset\images\dangerous\ff5d6c03003ae8646f53536647c62561.jpg
+Prosciutto Wrapped Asparagus,292.0,3.0,25.0,15.0,1.0,1.0,1210.0,safe,dataset\images\safe\03e5685010808e0e5de26f6584384732.jpg
+Bacon Wrapped Pineapple,108.0,9.0,8.0,1.0,8.0,0.0,106.0,safe,dataset\images\safe\22eeec2431752f073b90851ed7cf317e.jpg
+Buffalo Chicken Wraps,588.0,40.0,33.0,30.0,5.0,3.0,1208.0,risky,dataset\images\risky\81741f0caf6dff234a8b2e1f26c3553d.jpg
+Bacon Wrapped Smokies,163.0,11.0,11.0,7.0,10.0,,458.0,safe,dataset\images\safe\f61eefa1fca27d3610e17baccca160a2.jpg
+Asian Roll Lettuce Wrap,369.0,43.0,10.0,29.0,7.0,6.0,951.0,risky,dataset\images\risky\d2b9af5dab512ffa5ef9f1654daa40b4.jpg
+Asian Lettuce Wraps,388.0,24.0,22.0,23.0,10.0,5.0,580.0,risky,dataset\images\risky\94e8f357cc76e792469969a535dc53b0.jpg
+Bacon-Wrapped Bratwurst,353.0,16.0,22.0,13.0,11.0,0.0,751.0,safe,dataset\images\safe\4b87c751048a297763c92cab867de957.jpg
+Bacon-Wrapped Dates,78.0,11.0,3.0,3.0,9.0,1.0,157.0,safe,dataset\images\safe\5b94a0b090c64ab8d9d44442a78e74ff.jpg
+Bacon Wrapped Hamburgers,378.0,24.0,20.0,24.0,2.0,1.0,842.0,risky,dataset\images\risky\4d093eb7667e46350121f68e3391051d.jpg
+German Chocolate Cake Frosting,280.0,26.0,19.0,3.0,23.0,2.0,107.0,risky,dataset\images\risky\db146644668b3f731c403ccf9a8ecb83.jpg
+Flourless Chocolate Cake,341.0,28.0,24.0,5.0,24.0,2.0,66.0,risky,dataset\images\risky\b5a76752fc05e220ead266dd4a76cd8b.jpg
+Back-of-the-Box Hershey&#39;s Chocolate Cake,655.0,111.0,25.0,7.0,88.0,6.0,524.0,dangerous,dataset\images\dangerous\5bd6b805960f2fa3274bfee4be39f8ac.jpg
+Willard Family German Chocolate Cake,809.0,102.0,42.0,12.0,74.0,4.0,617.0,dangerous,dataset\images\dangerous\05e43cb693040f75e73666ce214c38e2.jpg
+Swedish Sticky Chocolate Cake (Kladdkaka),288.0,41.0,13.0,3.0,34.0,1.0,120.0,dangerous,dataset\images\dangerous\d3be1369742380bc4e26a78b9a922690.jpg
+One Bowl Chocolate Cake,159.0,26.0,5.0,2.0,17.0,1.0,208.0,risky,dataset\images\risky\92c63251c94e5016bed1af32fc1ec7a0.jpg
+Easy Microwave Chocolate Cake,433.0,54.0,21.0,9.0,27.0,3.0,233.0,dangerous,dataset\images\dangerous\d1072ce388ab345c4eed155a94f5209f.jpg
+Chocolate Cherry Cake,291.0,48.0,11.0,3.0,28.0,1.0,280.0,dangerous,dataset\images\dangerous\46c2864b48a407831d4c4c0b19c80956.jpg
+Karen A&#39;s Chocolate Dump Cake,192.0,31.0,8.0,3.0,20.0,2.0,210.0,risky,dataset\images\risky\e8eb8f2903412e1d2b7b924970f2a630.jpg
+Vegan Chocolate Cake,275.0,45.0,10.0,3.0,25.0,1.0,304.0,risky,dataset\images\risky\6ee124350ac2282fb196bebb1e4aa15f.jpg
+German Chocolate Cake III,735.0,88.0,41.0,9.0,63.0,3.0,458.0,dangerous,dataset\images\dangerous\aaae393d66040ba2c431fa39434d6457.jpg
+Flourless Chocolate Cake II,285.0,30.0,19.0,5.0,26.0,3.0,109.0,dangerous,dataset\images\dangerous\60c68e3ea416b3f42fdf38c5fdddb622.jpg
+Dark Chocolate Cake I,427.0,64.0,18.0,7.0,38.0,3.0,463.0,dangerous,dataset\images\dangerous\2a21c62f104974fa9b45dda23e2823d0.jpg
+Molten Chocolate Cakes with Sugar-Coated Raspberries,494.0,46.0,35.0,6.0,42.0,3.0,210.0,dangerous,dataset\images\dangerous\d4613853d5f3d61dcd0411ac19915538.jpg
+White Chocolate Cake,724.0,82.0,42.0,8.0,60.0,1.0,508.0,dangerous,dataset\images\dangerous\2ba82c7bb4d3915455d44d48d0855098.jpg
+German Chocolate Cake Frosting II,265.0,24.0,18.0,3.0,22.0,2.0,130.0,risky,dataset\images\risky\5d80a8c1ef42385fe7b88452bbb4488d.jpg
+Cherry Chocolate Cake,159.0,29.0,5.0,2.0,13.0,1.0,201.0,risky,dataset\images\risky\5bc2442831de7b6dca0f8a1033bfa836.jpg
+Chocolate Cake,162.0,27.0,6.0,3.0,17.0,1.0,131.0,risky,dataset\images\risky\45b0e7fdd4688a8f3ca9bc3c577cbb1f.jpg
+Warm Flourless Chocolate Cake with Caramel Sauce,544.0,61.0,34.0,7.0,56.0,4.0,153.0,dangerous,dataset\images\dangerous\c8ede4b19ecc474df4f6214057193767.jpg
+Banana Chocolate Chip Cake,122.0,17.0,6.0,2.0,10.0,1.0,60.0,safe,dataset\images\safe\2b695dc545b9a5882d5706468a74441c.jpg
+Grandpop&#39;s Special Chocolate Cake,322.0,53.0,11.0,5.0,35.0,2.0,272.0,dangerous,dataset\images\dangerous\b3f3dd7a01656e11d7a7732149d9ed8f.jpg
+Garbanzo Bean Chocolate Cake (Gluten Free!),229.0,37.0,9.0,5.0,25.0,3.0,180.0,risky,dataset\images\risky\ccfda98a5e86fa3862451d12b6bcee0c.jpg
+Eggless Chocolate Cake,276.0,45.0,10.0,3.0,25.0,2.0,208.0,risky,dataset\images\risky\a16d230a7702de182c37c2d5695131fc.jpg
+Chocolate Cakes with Liquid Centers,475.0,30.0,37.0,7.0,25.0,2.0,204.0,risky,dataset\images\risky\74c1e3e8ace92d2b44cef3659f654df1.jpg
+Strawberry Twinkie Dessert,292.0,40.0,13.0,4.0,27.0,1.0,168.0,dangerous,dataset\images\dangerous\d3cbceafabf2eca3544e03ccd0e89368.jpg
+Easy Pumpkin Dessert,261.0,29.0,15.0,4.0,20.0,1.0,251.0,risky,dataset\images\risky\64c2bb62c65385ad2d77da9128518d33.jpg
+Sopapilla Cheesecake Dessert,553.0,50.0,36.0,7.0,36.0,0.0,514.0,dangerous,dataset\images\dangerous\2251f528a7baa70308a579b0423e6afb.jpg
+Lemon Lush,591.0,59.0,37.0,8.0,27.0,1.0,467.0,dangerous,dataset\images\dangerous\198a0ed8fe4923e0c93718b484457045.jpg
+Cherry Dessert,448.0,32.0,35.0,4.0,15.0,1.0,336.0,risky,dataset\images\risky\ad5f77543f2b52a319c71df45e27e2a4.jpg
+Tiramisu Toffee Dessert,434.0,43.0,28.0,4.0,34.0,1.0,200.0,dangerous,dataset\images\dangerous\2be6b2bb4cf5de84f08cd76e078a1c91.jpg
+Fresh Peach Dessert,366.0,39.0,23.0,2.0,28.0,0.0,190.0,dangerous,dataset\images\dangerous\ec0f4de4f6044d4a5d7319268ea2a04c.jpg
+No Bake Double Good Dessert,135.0,14.0,8.0,2.0,11.0,1.0,72.0,safe,dataset\images\safe\6a40e66f0697a293cea4e1abf7ee7ce3.jpg
+Jimmy Carter Dessert,369.0,39.0,22.0,6.0,32.0,1.0,350.0,dangerous,dataset\images\dangerous\49a52e480469b95c5b20b156edf04c14.jpg
+Avocado Dessert,146.0,18.0,8.0,2.0,14.0,3.0,16.0,safe,dataset\images\safe\a69081dc8b93a3fead18da6957cfc4c2.jpg
+Four-Layer Delight,343.0,35.0,21.0,4.0,23.0,1.0,333.0,risky,dataset\images\risky\76cdeb6b89d9bf3686a4f41adfa53dc1.jpg
+Pumpkin Chocolate Dessert Cake,613.0,90.0,28.0,7.0,64.0,4.0,334.0,dangerous,dataset\images\dangerous\e0d936d25c25d1ef78b30346fff8aaaf.jpg
+Banana Chocolate Chip Dessert,174.0,25.0,8.0,2.0,17.0,1.0,125.0,risky,dataset\images\risky\484b7b3ec5bd3008ecefb30b55f22982.jpg
+Sweet Potato Casserole Dessert,309.0,42.0,15.0,3.0,30.0,3.0,103.0,dangerous,dataset\images\dangerous\e643dc1185b34ac24f2ca7dab304fc8a.jpg
+No-Bake Cheesecake with Cool Whip and Apples,372.0,45.0,21.0,4.0,26.0,1.0,235.0,dangerous,dataset\images\dangerous\a3d592c440165a0f336c0c5f585e844c.jpg
+Pumpkin Dessert,305.0,40.0,15.0,5.0,,2.0,325.0,risky,dataset\images\risky\104fccfb67c64be113da9859ba63ad76.jpg
+Pretzel Dessert,468.0,53.0,29.0,4.0,50.0,1.0,331.0,dangerous,dataset\images\dangerous\717add6994138dbdb8c8395b9ef33113.jpg
+Chocolate Éclair Dessert,401.0,66.0,14.0,4.0,47.0,1.0,481.0,dangerous,dataset\images\dangerous\47b48b0680649fafadbcd4a61b2e1484.jpg
+Blueberry Crisp I,566.0,112.0,12.0,5.0,84.0,3.0,544.0,dangerous,dataset\images\dangerous\71c492cb2017db3e15570f77728ee3e2.jpg
+Apple Enchilada Dessert,484.0,88.0,14.0,5.0,35.0,3.0,400.0,dangerous,dataset\images\dangerous\eda4d6f2f4772ae1a2a66a64374e62b0.jpg
+Dessert Pizza,261.0,34.0,14.0,2.0,17.0,1.0,182.0,risky,dataset\images\risky\bf30abbb773b1a0cd0beb2a286c32af1.jpg
+Ultimate Chocolate Dessert,377.0,30.0,29.0,3.0,10.0,0.0,69.0,risky,dataset\images\risky\a02ee967f7f5c970468fddd896a05305.jpg
+Old-Fashioned Shortcake,327.0,50.0,13.0,4.0,26.0,1.0,483.0,dangerous,dataset\images\dangerous\779a6d39b4d66cab2188ca1885b9bd4f.jpg
+Piggy Pudding Dessert Cake,254.0,22.0,17.0,4.0,14.0,1.0,137.0,risky,dataset\images\risky\2d6afd9f5698fe6e49fcc53dd67314a3.jpg
+Six-Egg Pound Cake,449.0,57.0,22.0,6.0,37.0,1.0,364.0,dangerous,dataset\images\dangerous\a3012c653727e1726a1ceb213b99f50d.jpg
+Grandma&#39;s Moist Cake,394.0,54.0,18.0,6.0,35.0,1.0,472.0,dangerous,dataset\images\dangerous\5bb4966205468bdabc48716e1b97d397.jpg
+Four Egg Yellow Cake,214.0,29.0,10.0,3.0,18.0,0.0,177.0,risky,dataset\images\risky\db22402c5c830ebc6c9448720f307744.jpg
+Easy Apple Coffee Cake,457.0,59.0,23.0,6.0,40.0,2.0,431.0,dangerous,dataset\images\dangerous\1f26cd409d00bcba97d2c3b5f14290b8.jpg
+Neiman Marcus Cake,428.0,64.0,18.0,5.0,50.0,0.0,358.0,dangerous,dataset\images\dangerous\be6ab728822cdf18780a8d83d12a2e3e.jpg
+Chess Cake,378.0,49.0,19.0,4.0,39.0,0.0,314.0,dangerous,dataset\images\dangerous\d75cfe10f11666b01218b3b5045cb0e0.jpg
+Zucchini Bundt Cake,439.0,56.0,23.0,5.0,40.0,2.0,349.0,dangerous,dataset\images\dangerous\3e21c9289c35a01ee418fd18cd7dc1a5.jpg
+Grandmother&#39;s Pound Cake,264.0,33.0,14.0,3.0,20.0,1.0,104.0,risky,dataset\images\risky\708ba4543d04ec73ef4ca6bffc5a51e9.jpg
+Tandy Cake,617.0,76.0,30.0,13.0,57.0,4.0,198.0,dangerous,dataset\images\dangerous\d0e917470eb6621a8ce9a8e0fabc4a77.jpg
+Easy Funnel Cakes,147.0,16.0,8.0,2.0,5.0,0.0,91.0,safe,dataset\images\safe\65d090cf0a958bb3140d83999d67d552.jpg
+Cola Cake,197.0,35.0,7.0,3.0,20.0,1.0,357.0,risky,dataset\images\risky\aa59e08f66a6cccede09098695d0408b.jpg
+Better Than Sex Cake with German Chocolate Cake Mix,352.0,48.0,17.0,4.0,,1.0,259.0,risky,dataset\images\risky\8c3a22ce337f434805d43b3d058bb2c9.jpg
+Dump Cake,228.0,28.0,13.0,3.0,12.0,1.0,174.0,risky,dataset\images\risky\d63038a4f186892f489dbf348de1c1a6.jpg
+Butter Pound Cake,532.0,65.0,28.0,6.0,43.0,1.0,137.0,dangerous,dataset\images\dangerous\5d426cd689398f2e533f60ec7f82c4ae.jpg
+Angel Food Cake,136.0,30.0,0.0,4.0,22.0,0.0,131.0,risky,dataset\images\risky\a230fe03a838771f4020e8d9c27b40ab.jpg
+Giant Ding Dong Cake,672.0,72.0,43.0,7.0,50.0,2.0,577.0,dangerous,dataset\images\dangerous\968b1bff11f418614120b71f7a8dc5cf.jpg
+7UP Bundt Cake,549.0,76.0,25.0,6.0,50.0,1.0,195.0,dangerous,dataset\images\dangerous\b744ffb4793e4b8dce687ca875a06707.jpg
+Easy Poke Cake,336.0,46.0,15.0,4.0,31.0,0.0,386.0,dangerous,dataset\images\dangerous\e12549e883909725c85ad0bc386f72ec.jpg
+"Egg-Free, Dairy-Free, Nut-Free Cake",319.0,51.0,12.0,4.0,31.0,2.0,304.0,dangerous,dataset\images\dangerous\c5b7be407b93b255111facd503a6762c.jpg
+Nany&#39;s White Cake,190.0,30.0,7.0,3.0,18.0,0.0,117.0,risky,dataset\images\risky\81eeaf28c2f94a106b130b558e99bcb2.jpg
+Pineapple Cake,181.0,29.0,7.0,2.0,21.0,1.0,154.0,risky,dataset\images\risky\7fc68af58bc55ba6b10f72fa097878fb.jpg
+Moist Apple and Walnut Cake,706.0,87.0,39.0,7.0,60.0,2.0,381.0,dangerous,dataset\images\dangerous\c81bdb7065e29f6a81eca5c1f284e3e3.jpg
+Chocolate Oil Cake,207.0,30.0,10.0,2.0,17.0,1.0,155.0,risky,dataset\images\risky\d4599c8e1e2969f73d2beb0dd7075cdc.jpg
+Pumpkin Crunch Cake,412.0,47.0,24.0,5.0,35.0,2.0,533.0,dangerous,dataset\images\dangerous\29ea49eeef7f7c1bcfb71e50dedd89ac.jpg
+Greek Honey Cake,423.0,62.0,19.0,5.0,53.0,1.0,196.0,dangerous,dataset\images\dangerous\24d2d90aa4e0bc78cdef91a86267b442.jpg
+Pan-Seared Lemon Tilapia with Parmesan Pasta,555.0,45.0,26.0,35.0,2.0,3.0,231.0,risky,dataset\images\risky\4177d298fd55cfe4498e76cf1c9566f2.jpg
+"Pasta with Scallops, Zucchini, and Tomatoes",335.0,46.0,9.0,19.0,4.0,3.0,266.0,risky,dataset\images\risky\8085293049d0db072f04d7465f6804ed.jpg
+Spinach and Sun-Dried Tomato Pasta,340.0,52.0,9.0,15.0,4.0,6.0,386.0,dangerous,dataset\images\dangerous\230ac0ec8cb0b26733b8b6f4cc37b068.jpg
+Balsamic Chicken and Pasta,682.0,65.0,32.0,35.0,7.0,4.0,1267.0,dangerous,dataset\images\dangerous\6d366fe05d0f8d97f44fd0a7d590aff5.jpg
+Pesto Pasta,225.0,32.0,7.0,8.0,0.0,3.0,71.0,risky,dataset\images\risky\0482f204c487718c4983501b48e4f8b6.jpg
+Lemony Garlic Shrimp with Pasta,502.0,45.0,20.0,33.0,2.0,3.0,11829.0,risky,dataset\images\risky\badbf5bf9cf805e9720b45cbe8d44680.jpg
+Easy Homemade Pasta,341.0,48.0,11.0,11.0,1.0,2.0,636.0,risky,dataset\images\risky\0837bf95c5ef8a3575c3a188f59d9e3e.jpg
+Creamy Garlic Pasta,543.0,47.0,32.0,17.0,3.0,2.0,1388.0,risky,dataset\images\risky\007d421adc7a6fe8fd7bd615bbda69ae.jpg
+Basic Homemade Pasta,176.0,32.0,2.0,6.0,0.0,1.0,412.0,risky,dataset\images\risky\85cf577991ed188a38651a68381f65af.jpg
+Champagne Shrimp and Pasta,608.0,39.0,29.0,32.0,3.0,3.0,459.0,risky,dataset\images\risky\ce1d845a5aa2b4b7bc86f9b095c02729.jpg
+Andrea&#39;s Pasta Fagioli,403.0,68.0,8.0,16.0,6.0,8.0,1223.0,dangerous,dataset\images\dangerous\8a75fb4824e288fcab7cf4a4779074b5.jpg
+Italian Confetti Pasta Salad,354.0,18.0,31.0,3.0,2.0,2.0,702.0,safe,dataset\images\safe\d129f2aa334c9eae83cc52dba13fadc9.jpg
+Tomato and Garlic Pasta,260.0,42.0,7.0,10.0,8.0,5.0,236.0,risky,dataset\images\risky\862cf61ab9f5fe6fbe553f067d16170a.jpg
+Best Ever Pasta Salad,538.0,38.0,41.0,8.0,2.0,2.0,545.0,risky,dataset\images\risky\304cd74f5064e7acf403bb0552910362.jpg
+Chicken Fajita Pasta Bake,836.0,71.0,43.0,43.0,7.0,8.0,1501.0,dangerous,dataset\images\dangerous\704dad523dc8ce05a021e9bb18adc191.jpg
+Rainbow Pasta Salad,415.0,26.0,29.0,14.0,5.0,2.0,1518.0,risky,dataset\images\risky\cb2d77d6c534b674813bb980fd80025e.jpg
+Angel Hair with Feta and Sun-Dried Tomatoes,369.0,39.0,18.0,16.0,6.0,4.0,809.0,risky,dataset\images\risky\1863360e42d2f730dd99332d6425db5e.jpg
+Savory Sea Scallops and Angel Hair Pasta,515.0,46.0,22.0,33.0,2.0,3.0,528.0,risky,dataset\images\risky\c7b20ea89bc6d5f0ef4882d70c245e53.jpg
+Souper Skillet Pasta,366.0,36.0,14.0,24.0,4.0,3.0,771.0,risky,dataset\images\risky\6eb7439bc4c73645019f23c65450588a.jpg
+American-Italian Pasta Salad,236.0,21.0,15.0,6.0,2.0,2.0,420.0,risky,dataset\images\risky\75bec353f0abc5488d054743df3c8447.jpg
+Sicilian Anchovy Pasta,355.0,54.0,10.0,12.0,3.0,3.0,516.0,dangerous,dataset\images\dangerous\1262aa9e74a10e3712bd6d7b2825a3d0.jpg
+Onion Pasta,579.0,60.0,33.0,12.0,5.0,6.0,115.0,dangerous,dataset\images\dangerous\e2accf97d8bb2f4bd7d84724ff329b4f.jpg
+Bacon and Parmesan Penne Pasta,412.0,46.0,17.0,17.0,1.0,3.0,509.0,risky,dataset\images\risky\982f135c3992350465077f0baf5dc2ed.jpg
+Garlic Penne Pasta,276.0,42.0,9.0,9.0,2.0,2.0,53.0,risky,dataset\images\risky\8cd447ed71fea41d13025c43caafb021.jpg
+Pasta Pancetta,477.0,50.0,25.0,15.0,4.0,3.0,345.0,dangerous,dataset\images\dangerous\29be3b667d9177951b03f3f18fdb6d01.jpg
+Roasted Tomato Pasta with Feta and Shrimp,702.0,95.0,23.0,32.0,11.0,6.0,1354.0,dangerous,dataset\images\dangerous\392c4b72ea622854241dfbe826d53cc3.jpg
+Creamy Chicken Lasagna,495.0,36.0,26.0,28.0,12.0,4.0,1061.0,risky,dataset\images\risky\e0c5bd7b0625f5f5b8abe680c56f23c5.jpg
+Easy Lasagna,377.0,26.0,17.0,29.0,8.0,3.0,870.0,risky,dataset\images\risky\1cea353e52dd28be3318818310b2ee00.jpg
+Chicken and Spinach Alfredo Lasagna,591.0,22.0,44.0,29.0,2.0,2.0,847.0,risky,dataset\images\risky\1a1e68aa285bafb52d28526421be2a6d.jpg
+Spinach Lasagna,289.0,15.0,17.0,20.0,,2.0,851.0,safe,dataset\images\safe\04948b1b532327f104dbe67cfd43f928.jpg
+Slow Cooker Lasagna,446.0,36.0,20.0,31.0,8.0,3.0,1420.0,risky,dataset\images\risky\decdde822e333e8966bc810b02884db9.jpg
+Easy Lasagna with Uncooked Noodles,702.0,63.0,30.0,44.0,12.0,5.0,1058.0,dangerous,dataset\images\dangerous\565a7bdd559f7c6b879369dca96cc4be.jpg
+World&#39;s Best Lasagna,448.0,37.0,21.0,30.0,9.0,4.0,1400.0,risky,dataset\images\risky\efd4556aafc6592c54281a16cfd2f362.jpg
+Homemade Lasagna,638.0,54.0,27.0,46.0,4.0,5.0,2053.0,dangerous,dataset\images\dangerous\245e6f7080113dfe2bd416c6f175a4b8.jpg
+White Cheese Chicken Lasagna,369.0,23.0,21.0,24.0,3.0,2.0,671.0,risky,dataset\images\risky\b67ba06ea5de00be7066718315f0ae3f.jpg
+Skillet Spinach Lasagna,633.0,52.0,33.0,34.0,10.0,5.0,1685.0,dangerous,dataset\images\dangerous\06a812568d8f2a071dc1f5c7d2c98f14.jpg
+Chef John&#39;s Lasagna,730.0,50.0,39.0,43.0,14.0,5.0,1514.0,dangerous,dataset\images\dangerous\651682dadda93bccb07c9b21ea870817.jpg
+Asparagus Lasagna,388.0,33.0,19.0,23.0,6.0,2.0,1008.0,risky,dataset\images\risky\a54bc06a410806e4183bda7bc2033d6c.jpg
+Cheese Lasagna,436.0,58.0,14.0,20.0,12.0,5.0,711.0,dangerous,dataset\images\dangerous\7cc30bc043db39a06b97ee1f4fee568c.jpg
+Maine Lobster Lasagna,553.0,20.0,37.0,37.0,4.0,1.0,1376.0,risky,dataset\images\risky\331c40eae5533682ea0ae486f706e0a6.jpg
+Cheesy Sausage Lasagna Soup,281.0,20.0,12.0,25.0,9.0,3.0,2113.0,risky,dataset\images\risky\bf9fe98e6992f77cff2a0d89ae904d08.jpg
+Easy Vegetarian Spinach Lasagna,305.0,37.0,10.0,18.0,6.0,4.0,443.0,risky,dataset\images\risky\834b5e173f0024c5d50ce3db31d97235.jpg
+Easy Four-Cheese Lasagna,568.0,56.0,23.0,34.0,11.0,4.0,1110.0,dangerous,dataset\images\dangerous\82b48acdabea10e19ec4737e1e5f3ec6.jpg
+Classic and Simple Meat Lasagna,501.0,47.0,19.0,36.0,12.0,6.0,999.0,risky,dataset\images\risky\88bbb7473fb65c0c2183f2a1637a22b4.jpg
+Simply Lasagna,344.0,27.0,16.0,22.0,6.0,2.0,551.0,risky,dataset\images\risky\9bd1e9fca7cd70cb39cb5bcabda973bd.jpg
+Artichoke Spinach Lasagna,396.0,45.0,16.0,21.0,12.0,7.0,1139.0,risky,dataset\images\risky\a7874f866267578fa7425143e3e75116.jpg
+Tofu Lasagna,324.0,26.0,15.0,24.0,5.0,3.0,569.0,risky,dataset\images\risky\29f7fb1f29660c776d736be6e721bdd7.jpg
+Easy Slow Cooker Lasagna,410.0,26.0,21.0,29.0,7.0,2.0,680.0,risky,dataset\images\risky\5a054d7b5f8303077c767a686d695b72.jpg
+Hearty Vegetable Lasagna,463.0,50.0,20.0,23.0,14.0,5.0,843.0,dangerous,dataset\images\dangerous\18e6c0b9aa044cf554e81b11cb310cf6.jpg
+Slow Cooker Mac and Cheese,432.0,34.0,25.0,18.0,5.0,1.0,524.0,risky,dataset\images\risky\b39605d065e6b9c8bd2f6eda7d76c1bf.jpg
+Buffalo Chicken Mac and Cheese,781.0,52.0,42.0,47.0,6.0,2.0,978.0,dangerous,dataset\images\dangerous\7a33467a4c7adf1cf0b4d4d2cffa5563.jpg
+Homemade Mac and Cheese,845.0,65.0,48.0,37.0,,3.0,881.0,dangerous,dataset\images\dangerous\478de7d608c9d7984b63e5b63387f2eb.jpg
+Mom&#39;s Favorite Baked Mac and Cheese,561.0,37.0,33.0,28.0,5.0,2.0,1194.0,risky,dataset\images\risky\81eecd58c7075c0e9bd86550fad722e6.jpg
+Chuck&#39;s Favorite Mac and Cheese,591.0,46.0,33.0,27.0,2.0,3.0,720.0,risky,dataset\images\risky\c999704abe899699b6a30c3690107c50.jpg
+One-Pot Chili Mac and Cheese,463.0,46.0,19.0,29.0,8.0,7.0,1233.0,risky,dataset\images\risky\776d4e58045fb432e248a8f508967db9.jpg
+Baked Mac and Cheese for One,469.0,30.0,30.0,20.0,7.0,2.0,1046.0,risky,dataset\images\risky\167708696ec6040441cc650d93df63f5.jpg
+Easy Mac and Cheese Muffins,209.0,18.0,10.0,11.0,2.0,1.0,382.0,safe,dataset\images\safe\fa6a58c780b123a7fcc43b437908cc73.jpg
+Smoked Gouda Mac and Cheese,329.0,46.0,10.0,14.0,6.0,2.0,321.0,risky,dataset\images\risky\5bcf31ac47f3c00d4e0c986a2352fce8.jpg
+Chef John&#39;s Lobster Mac and Cheese,975.0,62.0,53.0,63.0,10.0,2.0,1767.0,dangerous,dataset\images\dangerous\cb43d7d0b04d2852065b1ebe4b660cb4.jpg
+Simple Macaroni and Cheese,630.0,55.0,34.0,27.0,8.0,2.0,777.0,dangerous,dataset\images\dangerous\9dbb7defafd7b3bf06bd0393e1202c64.jpg
+Tasty Baked Mac and Cheese,455.0,31.0,30.0,16.0,2.0,1.0,532.0,risky,dataset\images\risky\03c979dc033d45aa2e206a0c5157902d.jpg
+Elsie&#39;s Baked Mac and Cheese,623.0,49.0,36.0,26.0,2.0,2.0,568.0,risky,dataset\images\risky\63c908d9bfb0b729dbb56f25ad7c5991.jpg
+Great Mac and Cheese,408.0,39.0,20.0,17.0,8.0,2.0,670.0,risky,dataset\images\risky\f54999f7b6011f763b40ca4f8078396c.jpg
+Kicked Up Mac and Cheese,352.0,20.0,23.0,16.0,5.0,1.0,690.0,risky,dataset\images\risky\20c340a48a23c90482f36416bbf9b607.jpg
+Lobster Mac and Cheese,913.0,55.0,49.0,61.0,6.0,3.0,1113.0,dangerous,dataset\images\dangerous\967f1860efea582790d2a719b1d96a9a.jpg
+Old School Mac n&#39; Cheese,507.0,40.0,30.0,22.0,5.0,3.0,783.0,risky,dataset\images\risky\b406f633b9300ea774e36ecace8c1634.jpg
+Cheddar Bacon Mac and Cheese,631.0,45.0,37.0,30.0,,2.0,950.0,risky,dataset\images\risky\001976f2cfc15efff0f97e007e531f48.jpg
+Fried Mac and Cheese Balls,543.0,42.0,32.0,20.0,7.0,2.0,1204.0,risky,dataset\images\risky\2d2112c284e5eb20f33e1ab4430c3a46.jpg
+Simple Mac and Cheese,270.0,27.0,12.0,12.0,9.0,1.0,691.0,risky,dataset\images\risky\923d9cdab51ad2a4c958694df2b7c238.jpg
+Restaurant Style Mac and Cheese,376.0,34.0,19.0,17.0,4.0,2.0,623.0,risky,dataset\images\risky\f75681ad1f9181e9c763ed9eefae32d8.jpg
+Easiest Mac-N-Cheese Ever!,136.0,16.0,5.0,6.0,2.0,1.0,242.0,safe,dataset\images\safe\6bc7ef28f7eefe7a83452239b631cd18.jpg
+Mac and Cheese II,650.0,59.0,32.0,30.0,7.0,2.0,818.0,dangerous,dataset\images\dangerous\6d6cbdcd7a5b47c0579c9def9de37054.jpg
+Lucy&#39;s Mac and Corn,350.0,32.0,22.0,10.0,4.0,2.0,671.0,risky,dataset\images\risky\458c3d5c7120698cd700d8106a70f2f6.jpg
+Sugar Cookie Frosting,59.0,10.0,2.0,0.0,10.0,,1.0,safe,dataset\images\safe\ecbb4025fc5b52611b9fe2c27debf764.jpg
+Butter Cookies,103.0,13.0,5.0,1.0,6.0,0.0,55.0,safe,dataset\images\safe\755104a29422e015c2e5e85bc373109a.jpg
+The Best Rolled Sugar Cookies,110.0,15.0,5.0,2.0,7.0,0.0,93.0,safe,dataset\images\safe\1f172b587f4f344c5cc33717e9dd469a.jpg
+Soft Oatmeal Cookies,218.0,32.0,9.0,3.0,17.0,1.0,213.0,risky,dataset\images\risky\525963393b4d6a714af56cb1de72907a.jpg
+Sugar Cookie Icing,42.0,11.0,,,10.0,,1.0,safe,dataset\images\safe\11692c9ff546e1f055758ee31d79cb95.jpg
+Double Chocolate Chip Cookies,162.0,22.0,9.0,2.0,16.0,1.0,148.0,risky,dataset\images\risky\0450144744a809cf5f29ae185a14a766.jpg
+Peanut Butter Kiss Cookies,127.0,14.0,7.0,4.0,,1.0,66.0,safe,dataset\images\safe\e696fc11a974c74b7e83aef5eda4053f.jpg
+Shortbread Cookies,490.0,49.0,31.0,5.0,17.0,1.0,219.0,risky,dataset\images\risky\8d8515deb54b4dc415aa39e2158a7ec0.jpg
+Ricotta Cookies,69.0,10.0,3.0,1.0,6.0,0.0,39.0,safe,dataset\images\safe\fb08b198c7d80a688ab01afddc4bb56c.jpg
+Best Gingerbread Men Cookies,158.0,24.0,6.0,2.0,11.0,1.0,125.0,risky,dataset\images\risky\d2fcb8a9ce296723380934e8f63d27b0.jpg
+Cream Cheese Cookies,54.0,6.0,3.0,1.0,3.0,0.0,22.0,safe,dataset\images\safe\1641d364afddce6f7c53783b231e5d05.jpg
+Italian Wedding Cookies,70.0,6.0,5.0,1.0,,0.0,19.0,safe,dataset\images\safe\a9f1f63e6c05c659325aa35f9fa445fc.jpg
+Molasses Cookies,120.0,19.0,5.0,1.0,12.0,0.0,179.0,safe,dataset\images\safe\74b546f4c3446b187e39453fc2719bc3.jpg
+Chocolate Covered Cherry Cookies,223.0,36.0,9.0,3.0,,2.0,100.0,risky,dataset\images\risky\121a2a70dde9fb244ce0c6942340bed0.jpg
+Classic Spritz Cookies,144.0,16.0,8.0,2.0,6.0,0.0,56.0,safe,dataset\images\safe\4fa466f76511d631aa3b9fd2a4e15a19.jpg
+Best Chocolate Chip Cookies,146.0,19.0,8.0,2.0,,1.0,76.0,safe,dataset\images\safe\d548ffc8d02b452b249925ebace4561a.jpg
+Persimmon Cookies,105.0,15.0,5.0,2.0,,1.0,83.0,safe,dataset\images\safe\41b0419e091383c11e85e907638a25d5.jpg
+Easy Sugar Cookies,86.0,12.0,4.0,1.0,6.0,0.0,60.0,safe,dataset\images\safe\41f78b444805477176f4c763da637d3c.jpg
+Pumpkin Chocolate Chip Cookies,202.0,27.0,11.0,2.0,17.0,2.0,171.0,risky,dataset\images\risky\f0ff8729d82a534cccbc24eb32ae5ee9.jpg
+Big Soft Ginger Cookies,143.0,21.0,6.0,2.0,11.0,0.0,147.0,risky,dataset\images\risky\a3be0e33300272bb14874c831430b435.jpg
+Banana Cookies,166.0,26.0,6.0,3.0,12.0,1.0,186.0,risky,dataset\images\risky\bc75d4705b302525dc0caf1dc8548d68.jpg
+3-Ingredient Peanut Butter Cookies,98.0,11.0,6.0,3.0,9.0,1.0,52.0,safe,dataset\images\safe\28c5304edb9dcf258023142de6745e24.jpg
+Chocolate Crinkle Cookies,58.0,10.0,2.0,1.0,6.0,1.0,34.0,safe,dataset\images\safe\a8e2366d9112205fb5b562053b8eef46.jpg
+Italian Ricotta Cookies,172.0,28.0,6.0,3.0,18.0,0.0,80.0,risky,dataset\images\risky\76df6e55e866c357932fed2ccf5113ef.jpg
